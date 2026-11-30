@@ -86,7 +86,7 @@ The same descriptions are in `ne_population_imd_variables.csv`, for reading into
 
 ## Joining
 
-Join on `lsoa21cd` or `msoa21cd`. Other files may spell these `LSOA21CD` and `MSOA21CD`: the codes are the same. The LSOA table also gives each LSOA's `msoa21cd`, so it can be used as an LSOA-to-MSOA lookup. Worked examples are in section 10 of [`scripts/01_population_imd_north_east.ipynb`](../scripts/01_population_imd_north_east.ipynb).
+Join on `lsoa21cd` or `msoa21cd`. Other files may spell these `LSOA21CD` and `MSOA21CD`: the codes are the same. The LSOA table also gives each LSOA's `msoa21cd`, so it can be used as an LSOA-to-MSOA lookup. Worked examples are in sections 4 and 5 of [`tutorial/07_population_imd_explore.ipynb`](../tutorial/07_population_imd_explore.ipynb).
 
 ## Sources and licence
 

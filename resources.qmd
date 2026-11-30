@@ -25,9 +25,10 @@ Starter notebooks and ready-to-use data for the hackathon are in the [**GitHub r
     -   `01_air_temperature.ipynb`: Imago air temperature (MSOA)
     -   `02_rgb_greens.ipynb`: RGB greenspace (LSOA)
     -   `05_eodh_data_access.ipynb`: accessing Sentinel-2 ARD and Landsat LST through EODH
+    -   `06_population_imd_acquire.ipynb`: how the population and deprivation tables in `data/` were built (you don't need to run it)
+    -   `07_population_imd_explore.ipynb`: exploring the population and deprivation tables and matching them with greenspace
     -   Notebooks for Sentinel-3 LST (~1 km) and NCEO LST (~100 m) will be added once those datasets are ready.
 -   [**`data/`**](https://github.com/Imago-SDRUK/Imago-EODH-Hack-2026/tree/main/data): North East boundaries and population/deprivation tables, with column definitions in [`VARIABLES.md`](https://github.com/Imago-SDRUK/Imago-EODH-Hack-2026/blob/main/data/VARIABLES.md). See the [Data page](datasets.qmd) for the full list.
--   [**`scripts/`**](https://github.com/Imago-SDRUK/Imago-EODH-Hack-2026/tree/main/scripts): the annotated notebooks used to prepare the data, if you want to see how it was made.
 
 You don't need a GitHub account to view or download them: open a notebook on GitHub to read it, or use **Code → Download ZIP** on the repository page to get everything.
 

@@ -83,7 +83,7 @@ Loaded for every team as context:
   - `ne_msoa_population_imd.csv` (253 MSOAs): the same aggregated to MSOA, with population-weighted deprivation scores and the share of residents in England's most deprived 20% of LSOAs.
   - `ne_population_imd_variables.csv`: a description of every column. Full definitions are in [`data/VARIABLES.md`](https://github.com/Imago-SDRUK/Imago-EODH-Hack-2026/blob/main/data/VARIABLES.md).
 
-These tables are in the [`data/`](https://github.com/Imago-SDRUK/Imago-EODH-Hack-2026/tree/main/data) folder of the repository and will be in your workspace. The Python notebook that builds them, with step-by-step notes, is in [`scripts/`](https://github.com/Imago-SDRUK/Imago-EODH-Hack-2026/tree/main/scripts) if you want to see how they were made. Its last two sections have starter plots and worked examples of merging these tables with the Imago products.
+These tables are in the [`data/`](https://github.com/Imago-SDRUK/Imago-EODH-Hack-2026/tree/main/data) folder of the repository and will be in your workspace. In [`tutorial/`](https://github.com/Imago-SDRUK/Imago-EODH-Hack-2026/tree/main/tutorial), `06_population_imd_acquire.ipynb` shows step by step how they were made, and `07_population_imd_explore.ipynb` has starter plots, maps and a worked example of matching them with the Imago greenspace product.
 
 ### 2.4 Joining the data {.unnumbered}
 

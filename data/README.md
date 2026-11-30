@@ -19,4 +19,4 @@ Join to boundaries and to the Imago products with `lsoa21cd` or `msoa21cd`.
 -   IMD ranks and deciles are national (England) and only meaningful at LSOA level. For MSOAs, use the population-weighted scores.
 -   Percentages are of usual residents (age) or of households (tenure).
 
-**Sources** (Open Government Licence v3.0): ONS Census 2021 tables TS001, TS007A and TS054 via Nomis; MHCLG English Indices of Deprivation 2025, File 7. Built by the notebook [`scripts/01_population_imd_north_east.ipynb`](../scripts/01_population_imd_north_east.ipynb).
+**Sources** (Open Government Licence v3.0): ONS Census 2021 tables TS001, TS007A and TS054 via Nomis; MHCLG English Indices of Deprivation 2025, File 7. Built by the notebook [`tutorial/06_population_imd_acquire.ipynb`](../tutorial/06_population_imd_acquire.ipynb).

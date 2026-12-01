@@ -34,7 +34,8 @@ jupyter lab
 
 - [ ] Update the RGB tutorial with the direct dataset link from the IMAGO Data Catalogue following the product release.
 - [ ] Update the Sentinel-3 LST tutorial with the direct dataset links for summer daytime and night-time products following their release.
-- [ ] Complete the NCEO LST tutorial outline (`04_lst_nceo.ipynb`, cells marked TODO) once the dataset is available.
+- [ ] Update the NCEO LST tutorial with the direct dataset links following Sentinel-3 LST release.
+      
 ## Data location and paths
 
 The notebooks currently use relative data paths based on the following folder structure used for development and testing:

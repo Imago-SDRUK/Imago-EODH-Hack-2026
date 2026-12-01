@@ -10,7 +10,7 @@ supporting explanations and guidance on interpreting the results.
 | [01_air_temp.ipynb](01_air_temp.ipynb) | IMAGO Air Temperature (MSOA) | Available |
 | [02_rgb.ipynb](02_rgb.ipynb) | RGB Greenspace (LSOA) | Available |
 | [03_lst_sentinel3.ipynb](03_lst_sentinel3.ipynb) | Sentinel-3 LST, ~1 km (MSOA) | Available |
-| [04_lst_nceo.ipynb](04_lst_nceo.ipynb) | NCEO LST, ~100 m (LSOA) | Outline (data in production) |
+| [04_lst_nceo.ipynb](04_lst_nceo.ipynb) | NCEO LST, ~100 m (LSOA) | Available |
 | [05_eodh_data_access.ipynb](05_eodh_data_access.ipynb) | Accessing Sentinel-2 ARD and Landsat LST through EODH | Available |
 | [06_population_imd_acquire.ipynb](06_population_imd_acquire.ipynb) | Census 2021 population and Indices of Deprivation 2025: building the tables | Available |
 | [07_population_imd_explore.ipynb](07_population_imd_explore.ipynb) | Population and deprivation: exploring, mapping and matching with greenspace | Available |

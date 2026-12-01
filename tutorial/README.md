@@ -15,7 +15,6 @@ supporting explanations and guidance on interpreting the results.
 | [06_population_imd_acquire.ipynb](06_population_imd_acquire.ipynb) | Census 2021 population and Indices of Deprivation 2025: building the tables | Available |
 | [07_population_imd_explore.ipynb](07_population_imd_explore.ipynb) | Population and deprivation: exploring, mapping and matching with greenspace | Available |
 
-The remaining notebooks will be uploaded once the corresponding datasets are ready.
 ## Population and deprivation notebooks
 
 The population and deprivation tables cover Census 2021 population (total, age, tenure) and the English Indices of Deprivation 2025 for the North East Mayoral Strategic Authority area, at LSOA level and aggregated to MSOA.

@@ -88,7 +88,7 @@ Imago turns imagery into indicators for the small areas councils already use.
 Problem statements set with policy partners in **Newcastle and the North East**.
 ::::
 
-:::: {.card .t-blue}
+:::: {.card .t-lav}
 [Mixed teams]{.card-title}
 
 Policy and technical participants together, working in **EODH**.
@@ -124,7 +124,7 @@ What sets the hottest neighbourhoods apart from the coolest in surface cover and
 How strongly is vegetation linked to lower surface temperature, and where does that link break down?
 ::::
 
-:::: {.card .t-blue}
+:::: {.card .t-lav}
 [3]{.num}
 []{.badge}
 
@@ -146,7 +146,9 @@ Is exposure to day and night heat unequal across social groups, and how much is 
 :::: {.card .team .t-orange}
 [Surface Tension]{.card-title}
 
-[What makes a hotspot?]{.challenge}
+[Confirmed]{.status .ok}
+
+[What makes a hotspot? · Urban heat]{.challenge}
 
 [Imago mentor: Munazza]{.mentor}
 
@@ -161,7 +163,9 @@ Is exposure to day and night heat unequal across social groups, and how much is 
 :::: {.card .team .t-green}
 [Green Buffer]{.card-title}
 
-[Does green cool?]{.challenge}
+[May merge]{.status .tbc}
+
+[Does green cool? · Greenspace and cooling]{.challenge}
 
 [Imago mentors: Maria, Reza, Rachel]{.mentor}
 
@@ -172,10 +176,12 @@ Is exposure to day and night heat unequal across social groups, and how much is 
 - Ambreen [· Durham County Council]{.aff}
 ::::
 
-:::: {.card .team .t-blue}
+:::: {.card .team .t-lav}
 [Unequal Degrees]{.card-title}
 
-[Who lives in the heat?]{.challenge}
+[May merge]{.status .tbc}
+
+[Who lives in the heat? · Unequal exposure]{.challenge}
 
 [Imago mentor: Elisabetta]{.mentor}
 
@@ -185,10 +191,12 @@ Is exposure to day and night heat unequal across social groups, and how much is 
 - Paul [· Gateshead Council]{.aff}
 ::::
 
-:::: {.card .team .t-blue}
+:::: {.card .team .t-lav}
 [Degrees Apart]{.card-title}
 
-[Who lives in the heat?]{.challenge}
+[Confirmed]{.status .ok}
+
+[Who lives in the heat? · Unequal exposure]{.challenge}
 
 [Imago mentor: Vitaly]{.mentor}
 
@@ -203,7 +211,7 @@ Is exposure to day and night heat unequal across social groups, and how much is 
 :::
 
 ::: footnote
-Teams may be adjusted slightly to reflect final sign-ups. EODH mentors also support all teams.
+Surface Tension and Degrees Apart are confirmed. Green Buffer and Unequal Degrees may merge, depending on final sign-ups. EODH mentors also support all teams.
 :::
 
 ## What each team delivers
@@ -233,7 +241,7 @@ One clear result from your challenge, backed by a map, plot or comparison.
 What a council or public health team should take away, and the limits of the data.
 ::::
 
-:::: {.card .t-blue}
+:::: {.card .t-lav}
 [3]{.num}
 []{.badge}
 
@@ -314,7 +322,7 @@ The 100 m pixel data are large: keep pixel work to Newcastle or a pilot area. Id
 </table>
 ```
 
-## Up next: Introduction to EODH {.dark background-color="#24226F"}
+## Up next: Introduction to EODH {.dark background-gradient="linear-gradient(180deg, #4a4a49 0%, #767a89 55%, #8C91A8 100%)"}
 
 [Earth Observation Data Hub]{.kicker}
 
@@ -356,7 +364,7 @@ The 100 m pixel data are large: keep pixel work to Newcastle or a pilot area. Id
 ::::
 :::
 
-## {.dark background-color="#24226F"}
+## {.dark background-gradient="linear-gradient(180deg, #4a4a49 0%, #767a89 55%, #8C91A8 100%)"}
 
 [See you in Newcastle · Wednesday 9 December · 10:00–16:00]{.kicker}
 

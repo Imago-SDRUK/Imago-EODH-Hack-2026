@@ -1,0 +1,323 @@
+---
+pagetitle: "Welcome & Housekeeping · From Pixels to Policy"
+format:
+  revealjs:
+    theme: [default, ../imago-slides.scss]
+    css: welcome.css
+    width: 1280
+    height: 720
+    margin: 0.06
+    slide-number: true
+    hash: true
+    embed-resources: true
+    progress: true
+    transition: none
+    controls: true
+---
+
+## {.title-slide-custom}
+
+[EODH workspace introduction · Wednesday 2 December]{.kicker}
+
+[Welcome to<br>From Pixels to Policy]{.big}
+
+[An Earth Observation Hackathon]{.lead .subtle}
+
+::: title-meta
+**Hackathon day:** Wednesday 9 December, 10:00–16:30 · Faraday Room, The Catalyst, Newcastle Helix
+
+**Today:** Elisabetta Pietrostefani (Imago) · Dylan Pilling (EODH) · Munazza Usmani (Imago)
+:::
+
+::: logo-strip
+![](../assets/Imago-logo.png){.logo-md fig-alt="Imago: Data Service for Imagery"}
+![](../assets/logos/EO-Data-Hub-logo_colour_425px.png){.logo-md fig-alt="Earth Observation Data Hub"}
+![](../assets/logos/InsightsNorthEast_Logo_FullColour_RGB-300x105.png){.logo-md fig-alt="Insights North East"}
+![](../assets/logos/NCEO_logo.jpg){.logo-sm fig-alt="National Centre for Earth Observation"}
+![](../assets/logos/UoL_logo.png){.logo-sm fig-alt="University of Leicester"}
+:::
+
+## Today's session {.align-top}
+
+[Wednesday 2 December · 11:00–12:00 · Microsoft Teams]{.kicker}
+
+```{=html}
+<table class="agenda">
+<tr class="now"><td>11:00</td><td><strong>Welcome &amp; housekeeping</strong></td><td>Imago · Elisabetta</td></tr>
+<tr class="next"><td>10 min</td><td><strong>Introduction to EODH</strong>: what the Hub is for, what it can do, and why use it to access and analyse Earth observation data</td><td>EODH · Dylan</td></tr>
+<tr><td>15 min</td><td><strong>Platform overview and demo</strong>: navigating the platform; workspaces, compute and storage; finding datasets such as Landsat and Sentinel-2; managing files, saving and exporting; limitations and good practice</td><td>EODH · Dylan</td></tr>
+<tr><td>20 min</td><td><strong>Hackathon workspaces, data and starter notebooks</strong>: an overview of the hackathon datasets, opening your workspace and launching Jupyter, and walking through the Python notebooks to load, explore, analyse and visualise the data</td><td>Imago · Munazza</td></tr>
+<tr><td></td><td><strong>Questions</strong></td><td>All</td></tr>
+</table>
+```
+
+## Everything is on the hackathon website
+
+::: website-box
+[imago-sdruk.github.io/Imago-EODH-Hack-2026](https://imago-sdruk.github.io/Imago-EODH-Hack-2026){.website-link}
+:::
+
+::: {.cards .c3}
+:::: {.card .light}
+[On the website]{.card-title}
+
+- Schedule and venue
+- Challenges and data
+- Expected outputs
+- Getting started with EODH
+- These slides
+::::
+
+:::: {.card .light}
+[Starter notebooks on GitHub]{.card-title}
+
+[github.com/Imago-SDRUK/Imago-EODH-Hack-2026](https://github.com/Imago-SDRUK/Imago-EODH-Hack-2026/tree/main/tutorial)
+
+Python notebooks in the `tutorial/` folder: load, explore, analyse and visualise each dataset.
+::::
+
+:::: {.card .light}
+[In your EODH workspace]{.card-title}
+
+All hackathon datasets and the starter notebooks, **preloaded and ready to run**, from the end of **Thursday 3 December**.
+::::
+:::
+
+## Why this hackathon?
+
+::: lead
+Can **satellite-derived indicators** help answer real local questions on **heat and greenspace**?
+:::
+
+::: {.cards .c3}
+:::: {.card .t-orange}
+[Indicators]{.card-title}
+
+Imago turns imagery into indicators for the small areas councils already use.
+::::
+
+:::: {.card .t-green}
+[Real questions]{.card-title}
+
+Problem statements set with policy partners in **Newcastle and the North East**.
+::::
+
+:::: {.card .t-lav}
+[Mixed teams]{.card-title}
+
+Policy and technical participants together, working in **EODH**.
+::::
+:::
+
+::: {.callout-bar .cb-green}
+**The test:** what can these indicators tell a decision-maker, and where do they fall short?
+:::
+
+## Three challenges: you have been assigned one
+
+::: {.cards .c3}
+:::: {.card .t-orange}
+[1]{.num}
+[]{.badge}
+
+[What makes a hotspot?]{.card-title}
+
+[Urban heat]{.tag}
+
+What sets the hottest neighbourhoods apart from the coolest in surface cover and built-up density?
+::::
+
+:::: {.card .t-green}
+[2]{.num}
+[]{.badge}
+
+[Does green cool?]{.card-title}
+
+[Greenspace and cooling]{.tag}
+
+How strongly is vegetation linked to lower surface temperature, and where does that link break down?
+::::
+
+:::: {.card .t-lav}
+[3]{.num}
+[]{.badge}
+
+[Who lives in the heat?]{.card-title}
+
+[Unequal exposure]{.tag}
+
+Is exposure to day and night heat unequal across social groups, and how much is linked to greenspace?
+::::
+:::
+
+::: callout-bar
+**Make the most of it.** Start in **Newcastle**; scale up to the North East if you have time. Every dataset is open to every team, so mix them as you need. Full details: **Challenges** page on the website.
+:::
+
+## Four teams
+
+::: {.cards .c4}
+:::: {.card .team .t-orange}
+[Surface Tension]{.card-title}
+
+[Confirmed]{.status .ok}
+
+[What makes a hotspot?<br>Urban heat]{.challenge}
+
+[Imago mentor]{.mlabel}
+
+[Munazza]{.mname}
+::::
+
+:::: {.card .team .t-green}
+[Green Buffer]{.card-title}
+
+[May merge]{.status .tbc}
+
+[Does green cool?<br>Greenspace and cooling]{.challenge}
+
+[Imago mentor]{.mlabel}
+
+[Ron]{.mname}
+
+[On the day]{.mlabel}
+
+[Rachel, Maria]{.mname}
+::::
+
+:::: {.card .team .t-lav}
+[Unequal Degrees]{.card-title}
+
+[May merge]{.status .tbc}
+
+[Who lives in the heat?<br>Unequal exposure]{.challenge}
+
+[Imago mentor]{.mlabel}
+
+[Elisabetta]{.mname}
+::::
+
+:::: {.card .team .t-lav}
+[Degrees Apart]{.card-title}
+
+[Confirmed]{.status .ok}
+
+[Who lives in the heat?<br>Unequal exposure]{.challenge}
+
+[Imago mentor]{.mlabel}
+
+[Vitaly]{.mname}
+::::
+:::
+
+## What each team delivers
+
+[By 15:30 on Wednesday 9 December]{.kicker}
+
+::: {.cards .c3}
+:::: {.card .t-orange}
+[1]{.num}
+[]{.badge}
+
+[A key finding]{.card-title}
+
+[What the data show]{.tag}
+
+One clear result from your challenge, backed by a map, plot or comparison.
+::::
+
+:::: {.card .t-green}
+[2]{.num}
+[]{.badge}
+
+[A key message]{.card-title}
+
+[What it means]{.tag}
+
+What a council or public health team should take away, and the limits of the data.
+::::
+
+:::: {.card .t-lav}
+[3]{.num}
+[]{.badge}
+
+[Suggested next steps]{.card-title}
+
+[Where it goes next]{.tag}
+
+What would make this usable in practice: more data, better methods, a policy use.
+::::
+:::
+
+::: {.callout-bar .cb-green}
+**Then present:** 7 minutes, maximum 5 slides or another visual output, plus 2 minutes of questions.\
+*The question · the data · the finding · the caveats · next steps.* Strong outputs may become data stories in the **Book of Imagery**.
+:::
+
+## Time is short: the day on Wednesday 9 December {.align-top}
+
+[Faraday Room, The Catalyst, Newcastle Helix]{.kicker}
+
+```{=html}
+<table class="agenda">
+<tr><td>09:30–10:00</td><td>Arrival, registration and coffee</td><td></td></tr>
+<tr><td>10:00–10:30</td><td>Welcome, framing and a quick tour of the data</td><td></td></tr>
+<tr class="work"><td>10:30–12:30</td><td><strong>Sprint 1</strong>: scope, explore and build</td><td>2 h</td></tr>
+<tr><td>12:30–13:15</td><td>Lunch</td><td></td></tr>
+<tr><td>13:15–13:30</td><td>Mid-point stand-up (2 minutes per team)</td><td></td></tr>
+<tr class="work"><td>13:30–15:30</td><td><strong>Sprint 2</strong>: build, refine and prepare to present</td><td>2 h</td></tr>
+<tr class="now"><td>15:30–16:10</td><td><strong>Team presentations</strong> (7 min + 2 min questions)</td><td></td></tr>
+<tr><td>16:10–16:30</td><td>Feedback from policy partners and close</td><td></td></tr>
+</table>
+```
+
+::: {.callout-bar .tight}
+**About 4 hours of actual work.** Draft schedule: timings may shift slightly on the day.
+:::
+
+## Make the most of the day
+
+::: {.cards .c2}
+:::: {.card .plain}
+[One clear answer to one question]{.card-title}
+
+Aim for a single, well-framed question, not a complete analysis. Agree it with your team **before** the day.
+::::
+
+:::: {.card .plain}
+[Use the data provided]{.card-title}
+
+Everything is prepared and loaded in your workspace. Bringing in new datasets is **discouraged**: there isn't time to clean them.
+::::
+
+:::: {.card .plain}
+[Arrive ready to run]{.card-title}
+
+Log in to your workspace and run a starter notebook **before 9 December**. Login problems on the day cost your team its first sprint.
+::::
+
+:::: {.card .plain}
+[Watch the compute]{.card-title}
+
+The 100 m pixel data are large: keep pixel work to Newcastle or a pilot area. Idle notebook servers stop after **one hour**, so save often.
+::::
+:::
+
+## Up next: Introduction to EODH {.dark background-gradient="linear-gradient(180deg, #4a4a49 0%, #767a89 55%, #8C91A8 100%)"}
+
+[Earth Observation Data Hub]{.kicker}
+
+[Over to Dylan]{.big}
+
+[What the Hub is for, what it can do, and a tour of the platform]{.lead .subtle}
+
+
+## {.dark background-gradient="linear-gradient(180deg, #4a4a49 0%, #767a89 55%, #8C91A8 100%)"}
+
+[See you in Newcastle · Wednesday 9 December · 10:00–16:30]{.kicker}
+
+[Questions?]{.big}
+
+[Faraday Room, The Catalyst, 3 Science Square, Newcastle Helix, NE4 5TG]{.lead .subtle}
+
+[imago-sdruk.github.io/Imago-EODH-Hack-2026](https://imago-sdruk.github.io/Imago-EODH-Hack-2026)

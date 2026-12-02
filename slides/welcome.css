@@ -1,0 +1,146 @@
+/* Extra styling for the welcome deck (builds on imago-slides.scss).
+   Palette matched to imago.ac.uk: charcoal #4a4a49, lavender grey #8C91A8 / #B8BCD1, green #03CEA3, orange #FF8F42 (logo),
+   grey #B8BCD1, light-grey #E2E5F3, dark-grey #8C91A8, imago-grey #4a4a49, white. */
+
+@font-face {
+  font-family: 'Figtree';
+  src: url('fonts/Figtree.ttf') format('truetype');
+  font-weight: 300 900;
+  font-style: normal;
+}
+
+.reveal, .reveal h1, .reveal h2, .reveal h3, .reveal .slides section,
+.reveal table, .reveal li, .reveal p { font-family: 'Figtree', sans-serif; }
+
+.reveal .slides section { font-size: 0.72em; }
+.reveal h2 { font-size: 1.45em; font-weight: 700; margin-bottom: 0.4em; color: #4a4a49; }
+
+.kicker {
+  display: block; font-size: 0.6em; font-weight: 800; letter-spacing: 0.18em;
+  text-transform: uppercase; color: #FF8F42; margin-bottom: 0.3em;
+}
+.subtle { color: #8C91A8; }
+.lead { font-size: 1.2em; line-height: 1.35; }
+.big { display: block; font-size: 2.4em; font-weight: 700; color: #4a4a49; line-height: 1.05; margin: 0.15em 0 0.25em; }
+
+/* Title slide */
+.title-meta { margin-top: 0.8em; font-size: 0.9em; color: #4a4a49; line-height: 1.6; }
+.title-meta p { margin: 0.1em 0; }
+.title-meta strong { color: #4a4a49; }
+.logo-strip {
+  display: flex; align-items: center; justify-content: space-between; gap: 1.2em;
+  margin-top: 1.4em; padding-top: 0.9em; border-top: 2px solid #E2E5F3;
+}
+.logo-strip p { display: contents; }
+.logo-strip img { max-height: 70px; width: auto; margin: 0 !important; object-fit: contain; }
+
+/* Website slide */
+.website-box {
+  background: #4a4a49; border: 1px solid #03CEA3; border-radius: 14px; padding: 0.7em 0.9em; text-align: center; margin: 0.2em 0 0.7em;
+}
+.website-box p { margin: 0; }
+.reveal .website-box a.website-link { color: #03CEA3; font-size: 1.45em; font-weight: 800; }
+.card a { color: #4a4a49; text-decoration: underline; text-decoration-color: #03CEA3; word-break: break-all; }
+
+/* Cards */
+.cards { display: grid; gap: 0.6em; margin-top: 0.5em; }
+.cards.c2 { grid-template-columns: repeat(2, 1fr); }
+.cards.c3 { grid-template-columns: repeat(3, 1fr); }
+.cards.c4 { grid-template-columns: repeat(4, 1fr); }
+.card {
+  background: #4a4a49; border: 1px solid #03CEA3; color: #FFFFFF; border-radius: 14px;
+  padding: 0.75em 0.8em 0.8em; position: relative; line-height: 1.28;
+}
+.card.light { background: #E2E5F3; color: #4a4a49; border: none; }
+.card.light .card-title { color: #4a4a49; }
+.card .num { position: absolute; top: 0.2em; right: 0.45em; font-size: 2.4em; font-weight: 300; color: #B8BCD1; }
+.card .badge { display: inline-block; width: 1.9em; height: 1.9em; border-radius: 0.35em; margin-bottom: 0.45em; }
+.card.t-orange .badge { background: #FF8F42; }
+.card.t-green .badge  { background: #03CEA3; }
+.card.t-lav .badge   { background: #B8BCD1; }
+.card.t-orange, .card.t-green, .card.t-lav { color: #FFFFFF; }
+.card.t-orange { border-top: 8px solid #FF8F42; }
+.card.t-green  { border-top: 8px solid #03CEA3; }
+.card.t-lav   { border-top: 8px solid #B8BCD1; }
+.card-title { display: block; font-size: 1.05em; font-weight: 800; color: #FFFFFF; margin: 0 0 0.2em; line-height: 1.15; }
+.card .tag { display: block; font-size: 0.62em; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 0.45em; }
+.card.t-orange .tag { color: #FF8F42; }
+.card.t-green .tag  { color: #03CEA3; }
+.card.t-lav .tag   { color: #B8BCD1; }
+.card p { margin: 0.2em 0 0.35em; font-size: 0.82em; color: inherit; }
+.card ul { margin: 0.2em 0 0 1em; padding: 0; font-size: 0.78em; }
+.card li { margin-bottom: 0.25em; color: inherit; }
+
+/* Team cards */
+.team .challenge { display: block; font-size: 0.68em; font-weight: 800; margin-bottom: 0.4em; }
+.team.t-orange .challenge { color: #FF8F42; }
+.team.t-green .challenge  { color: #03CEA3; }
+.team.t-lav .challenge   { color: #B8BCD1; }
+.team .mentor { display: block; font-size: 0.66em; color: #E2E5F3; margin-bottom: 0.5em; }
+.team ul { list-style: none; margin-left: 0; font-size: 0.68em; }
+.team li { border-top: 1px solid rgba(184,188,209,0.35); padding: 0.22em 0; margin: 0; }
+.team li .aff { color: #B8BCD1; }
+
+/* Callouts and tables */
+.callout-bar {
+  border-left: 6px solid #FF8F42; background: rgba(255,143,66,0.12);
+  padding: 0.45em 0.7em; border-radius: 6px; margin-top: 0.6em; font-size: 0.85em; color: #4a4a49;
+}
+.callout-bar.cb-green { border-color: #03CEA3; background: rgba(3,206,163,0.12); }
+
+.agenda { width: 100%; border-collapse: collapse; font-size: 0.8em; }
+.agenda td { padding: 0.38em 0.5em; border-bottom: 1px solid #E2E5F3; vertical-align: top; color: #4a4a49; }
+.agenda td:first-child { width: 16%; color: #8C91A8; white-space: nowrap; }
+.agenda td:last-child { width: 20%; color: #4a4a49; font-weight: 700; text-align: right; }
+.agenda tr.now td { background: rgba(255,143,66,0.15); }
+.agenda tr.next td { background: rgba(3,206,163,0.15); }
+.agenda tr.work td { background: rgba(140,145,168,0.18); }
+
+.steps ul { list-style: none; margin: 0; padding: 0; }
+.steps { counter-reset: step; font-size: 0.82em; }
+.steps li { list-style: none; counter-increment: step; position: relative; padding: 0.35em 0 0.35em 2.2em; border-bottom: 1px solid #E2E5F3; }
+.steps li::before {
+  content: counter(step); position: absolute; left: 0; top: 0.35em;
+  width: 1.5em; height: 1.5em; border-radius: 50%; background: #4a4a49; color: #FFFFFF;
+  text-align: center; line-height: 1.5em; font-weight: 700; font-size: 0.9em;
+}
+
+.footnote { font-size: 0.55em; color: #8C91A8; margin-top: 0.6em; }
+
+/* Dark slides in Imago navy */
+
+.reveal section.dark h2 { color: #FFFFFF; }
+.reveal section.dark .big { color: #FFFFFF; }
+.reveal section.dark .kicker { color: #03CEA3; }
+.reveal section.dark .subtle { color: #E2E5F3; }
+.reveal section.dark a { color: #03CEA3; }
+.reveal .slides section.align-top { justify-content: flex-start; }
+
+.team .status { display: inline-block; font-size: 0.55em; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; padding: 0.15em 0.5em; border-radius: 1em; margin-bottom: 0.45em; }
+.team .status.ok  { background: #03CEA3; color: #4a4a49; }
+.team .status.tbc { background: #B8BCD1; color: #4a4a49; }
+.reveal .footnote { font-size: 0.6em; }
+
+.reveal section.dark h2, .reveal section.dark .big { color: #FFFFFF; }
+.reveal section.dark .kicker { color: #03CEA3; }
+.reveal .slides section.dark { background-color: transparent !important; }
+
+
+.team .challenge { font-size: 0.8em; line-height: 1.3; margin: 0.3em 0 0.8em; }
+.team .mlabel { display: block; font-size: 0.55em; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: #B8BCD1; margin-top: 0.5em; }
+.team .mname { display: block; font-size: 0.85em; color: #FFFFFF; }
+.team p { margin: 0.1em 0; }
+.card.team { min-height: 11em; }
+.card.plain { color: #FFFFFF; }
+.card.plain .card-title { color: #03CEA3; }
+.callout-bar.tight { margin-top: 0.4em; }
+
+.reveal .logo-strip img.logo-md { max-height: 66px; }
+.reveal .logo-strip img.logo-sm { max-height: 40px; }
+.reveal table.agenda { margin: 0.5em 0 0 0 !important; }
+.card.team { min-height: 0; padding: 0.9em 1em 1em; }
+.card.team .card-title { font-size: 1.35em; margin-bottom: 0.35em; }
+.team .status { font-size: 0.62em; }
+.team .challenge { font-size: 1em; line-height: 1.3; margin: 0.5em 0 0.9em; }
+.team .mlabel { font-size: 0.62em; margin-top: 0.7em; }
+.team .mname { font-size: 1.05em; }

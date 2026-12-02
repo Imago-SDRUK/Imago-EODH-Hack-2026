@@ -19,18 +19,27 @@ A walkthrough of the site: the schedule, preparation meetings, challenges, data 
 
 ## Hackathon notebooks and data {.unnumbered}
 
-Starter notebooks and ready-to-use data for the hackathon are in the [**GitHub repository**](https://github.com/Imago-SDRUK/Imago-EODH-Hack-2026). The same materials will be preloaded in your team's EODH workspace, and we'll walk through them at the [2 December session](preparation.qmd).
+::: callout-important
+**Where to find the materials**\
+**In your EODH workspace (from the end of Thursday 3 December):** all hackathon datasets and the starter notebooks, preloaded and ready to run.\
+**On GitHub, now:** the starter notebooks in [**`tutorial/`**](https://github.com/Imago-SDRUK/Imago-EODH-Hack-2026/tree/main/tutorial), so you can read them before the day. The heat and greenspace datasets are too large for GitHub and are only in the workspaces; the [`data/`](https://github.com/Imago-SDRUK/Imago-EODH-Hack-2026/tree/main/data) folder holds the smaller supporting tables.
+:::
 
--   [**`tutorial/`**](https://github.com/Imago-SDRUK/Imago-EODH-Hack-2026/tree/main/tutorial): example Python notebooks, each following the same steps (load, explore, analyse, visualise):
-    -   `01_air_temperature.ipynb`: Imago air temperature (MSOA)
-    -   `02_rgb_greens.ipynb`: RGB greenspace (LSOA)
-    -   `05_eodh_data_access.ipynb`: accessing Sentinel-2 ARD and Landsat LST through EODH
-    -   `06_population_imd_acquire.ipynb`: how the population and deprivation tables in `data/` were built (you don't need to run it)
-    -   `07_population_imd_explore.ipynb`: exploring the population and deprivation tables and matching them with greenspace
-    -   Notebooks for Sentinel-3 LST (~1 km) and NCEO LST (~100 m) will be added once those datasets are ready.
--   [**`data/`**](https://github.com/Imago-SDRUK/Imago-EODH-Hack-2026/tree/main/data): North East boundaries and population/deprivation tables, with column definitions in [`VARIABLES.md`](https://github.com/Imago-SDRUK/Imago-EODH-Hack-2026/blob/main/data/VARIABLES.md). See the [Data page](datasets.qmd) for the full list.
+Every notebook follows the same steps: load, explore, analyse and visualise. Munazza walks through them at the [2 December session](preparation.qmd) ([slides](slides/welcome.html)).
 
-You don't need a GitHub account to view or download them: open a notebook on GitHub to read it, or use **Code → Download ZIP** on the repository page to get everything.
+| Notebook | Dataset | Status |
+|----------------------------|------------------------------------|-------------|
+| [`01_air_temp.ipynb`](https://github.com/Imago-SDRUK/Imago-EODH-Hack-2026/blob/main/tutorial/01_air_temp.ipynb) | Imago air temperature indicators, HadUK-Grid (MSOA) | Available |
+| [`02_rgb.ipynb`](https://github.com/Imago-SDRUK/Imago-EODH-Hack-2026/blob/main/tutorial/02_rgb.ipynb) | Imago greenspace (LSOA) | Available |
+| [`03_lst_sentinel3.ipynb`](https://github.com/Imago-SDRUK/Imago-EODH-Hack-2026/blob/main/tutorial/03_lst_sentinel3.ipynb) | Imago Sentinel-3 LST heat indicators, ~1 km (MSOA) | Available |
+| [`04_lst_nceo.ipynb`](https://github.com/Imago-SDRUK/Imago-EODH-Hack-2026/blob/main/tutorial/04_lst_nceo.ipynb) | NCEO LST, ~100 m (LSOA) | Available |
+| [`05_eodh_data_access.ipynb`](https://github.com/Imago-SDRUK/Imago-EODH-Hack-2026/blob/main/tutorial/05_eodh_data_access.ipynb) | Sentinel-2 ARD and Landsat LST, accessed through EODH | Available |
+| [`06_population_imd_acquire.ipynb`](https://github.com/Imago-SDRUK/Imago-EODH-Hack-2026/blob/main/tutorial/06_population_imd_acquire.ipynb) | How the population and deprivation tables were built (you don't need to run it) | Available |
+| [`07_population_imd_explore.ipynb`](https://github.com/Imago-SDRUK/Imago-EODH-Hack-2026/blob/main/tutorial/07_population_imd_explore.ipynb) | Exploring the population and deprivation tables and matching them with greenspace | Available |
+
+Supporting tables in `data/`: North East LSOA boundaries and population/deprivation tables (LSOA and MSOA), with column definitions in [`VARIABLES.md`](https://github.com/Imago-SDRUK/Imago-EODH-Hack-2026/blob/main/data/VARIABLES.md). See the [Data page](datasets.qmd) for the full dataset list.
+
+You don't need a GitHub account to view them: open a notebook on GitHub to read it, or use **Code → Download ZIP** on the repository page. The notebooks are designed to run in the EODH workspaces, where the data are preloaded.
 
 ------------------------------------------------------------------------
 

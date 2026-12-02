@@ -44,12 +44,20 @@ If you can't make your team's slot, you can contribute **by email** instead. Let
 
 The Earth Observation Data Hub (EODH) and Imago teams will introduce the technical workspace you'll use on the day. We'll take questions as we go.
 
+[Welcome & housekeeping slides](slides/welcome.html){.btn .btn-outline-primary target="_blank"}
+
 | Time | Session | Led by |
 |------|---------|--------|
 | 10 min | **Introduction to EODH:** what the Hub is for, what it can do, and why it is useful for accessing and analysing Earth observation data | EODH |
-| 10 min | **Platform overview and demo:** navigating the platform; workspaces, computing environments and storage; finding other datasets such as Landsat and Sentinel-2; managing files, saving work and exporting outputs; limitations and good practice | EODH |
-| 25 min | **Hackathon workspaces, datasets and notebooks:** opening your team workspace and launching Jupyter; finding the preloaded datasets and materials; walking through the Python notebooks; running example code to load, explore, analyse and visualise the data | Imago |
+| 15 min | **Platform overview and demo:** navigating the platform; workspaces, computing environments and storage; finding other datasets such as Landsat and Sentinel-2; managing files, saving work and exporting outputs; limitations and good practice | EODH |
+| 20 min | **Hackathon workspaces, datasets and notebooks:** an overview of the hackathon data and starter notebooks; opening your team workspace and launching Jupyter; finding the preloaded datasets and materials; walking through the Python notebooks; running example code to load, explore, analyse and visualise the data | Imago |
+| | **Questions** | All |
 | 5 min | **Next steps:** what to do before the hackathon, documentation, resources and where to get technical support | Imago |
+
+::: callout-important
+**After 2 December**\
+Team workspaces, with the hackathon data loaded, will be available on EODH by the **end of Thursday 3 December**. To be added to yours, make sure you have **signed up to EODH** and **filled in the survey circulated by Brigid**. Then open your workspace and run a starter notebook before 9 December.
+:::
 
 ::: callout-tip
 **Before 2 December**\

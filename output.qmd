@@ -19,7 +19,7 @@ Outputs can take whatever form best communicates the findings: a static map with
 
 ## Presentation {.unnumbered}
 
-Each team gives a **5-minute presentation (maximum 5 slides)** at the end of the day, followed by 2 minutes of questions. The [judges](workshop.qmd#mentors-and-judges) will give feedback on relevance, use of the data, honesty about limits and clarity. A good presentation covers:
+Each team gives a **7-minute presentation (maximum 5 slides, or another visual output)** at the end of the day, followed by 2 minutes of questions. The [judges](workshop.qmd#mentors-and-judges) will give feedback on relevance, use of the data, honesty about limits and clarity. A good presentation covers:
 
 1.  **The question** — what decision does this support, and for whom?
 2.  **The data** — what you used and why

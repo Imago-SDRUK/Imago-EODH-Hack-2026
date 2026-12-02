@@ -2,16 +2,13 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.36">
+<meta name="generator" content="quarto-1.8.26">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
 <title>Resources – From Pixels to Policy: An Earth Observation Hackathon</title>
 <style>
-/* Default styles provided by pandoc.
-** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
-*/
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
 div.columns{display: flex; gap: min(4vw, 1.5em);}
@@ -38,14 +35,15 @@ ul.task-list li input[type="checkbox"] {
 <link href="./assets/Imago-logo.png" rel="icon" type="image/png">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/axe/axe-check.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-845c23b38eaddc0f92fda52bfe77a8c8.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-587c61ba64f3a5504c4d52d930310e48.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-cfa430b7423e8e76c37ea45e2c2bcd61.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-32d926d89701e24f8763addf48cbbfc8.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -266,19 +264,70 @@ ul.task-list li input[type="checkbox"] {
 <hr>
 <section id="hackathon-notebooks-and-data" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="hackathon-notebooks-and-data">Hackathon notebooks and data</h2>
-<p>Starter notebooks and ready-to-use data for the hackathon are in the <a href="https://github.com/Imago-SDRUK/Imago-EODH-Hack-2026"><strong>GitHub repository</strong></a>. The same materials will be preloaded in your team’s EODH workspace, and we’ll walk through them at the <a href="./preparation.html">2 December session</a>.</p>
-<ul>
-<li><a href="https://github.com/Imago-SDRUK/Imago-EODH-Hack-2026/tree/main/tutorial"><strong><code>tutorial/</code></strong></a>: example Python notebooks, each following the same steps (load, explore, analyse, visualise):
-<ul>
-<li><code>01_air_temperature.ipynb</code>: Imago air temperature (MSOA)</li>
-<li><code>02_rgb_greens.ipynb</code>: RGB greenspace (LSOA)</li>
-<li><code>05_eodh_data_access.ipynb</code>: accessing Sentinel-2 ARD and Landsat LST through EODH</li>
-<li>Notebooks for Sentinel-3 LST (~1 km) and NCEO LST (~100 m) will be added once those datasets are ready.</li>
-</ul></li>
-<li><a href="https://github.com/Imago-SDRUK/Imago-EODH-Hack-2026/tree/main/data"><strong><code>data/</code></strong></a>: North East boundaries and population/deprivation tables, with column definitions in <a href="https://github.com/Imago-SDRUK/Imago-EODH-Hack-2026/blob/main/data/VARIABLES.md"><code>VARIABLES.md</code></a>. See the <a href="./datasets.html">Data page</a> for the full list.</li>
-<li><a href="https://github.com/Imago-SDRUK/Imago-EODH-Hack-2026/tree/main/scripts"><strong><code>scripts/</code></strong></a>: the annotated notebooks used to prepare the data, if you want to see how it was made.</li>
-</ul>
-<p>You don’t need a GitHub account to view or download them: open a notebook on GitHub to read it, or use <strong>Code → Download ZIP</strong> on the repository page to get everything.</p>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Important
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Where to find the materials</strong><br>
+<strong>In your EODH workspace (from the end of Thursday 3 December):</strong> all hackathon datasets and the starter notebooks, preloaded and ready to run.<br>
+<strong>On GitHub, now:</strong> the starter notebooks in <a href="https://github.com/Imago-SDRUK/Imago-EODH-Hack-2026/tree/main/tutorial"><strong><code>tutorial/</code></strong></a>, so you can read them before the day. The heat and greenspace datasets are too large for GitHub and are only in the workspaces; the <a href="https://github.com/Imago-SDRUK/Imago-EODH-Hack-2026/tree/main/data"><code>data/</code></a> folder holds the smaller supporting tables.</p>
+</div>
+</div>
+<p>Every notebook follows the same steps: load, explore, analyse and visualise. Munazza walks through them at the <a href="./preparation.html">2 December session</a> (<a href="slides/welcome.html">slides</a>).</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Notebook</th>
+<th>Dataset</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="https://github.com/Imago-SDRUK/Imago-EODH-Hack-2026/blob/main/tutorial/01_air_temp.ipynb"><code>01_air_temp.ipynb</code></a></td>
+<td>Imago air temperature indicators, HadUK-Grid (MSOA)</td>
+<td>Available</td>
+</tr>
+<tr class="even">
+<td><a href="https://github.com/Imago-SDRUK/Imago-EODH-Hack-2026/blob/main/tutorial/02_rgb.ipynb"><code>02_rgb.ipynb</code></a></td>
+<td>Imago greenspace (LSOA)</td>
+<td>Available</td>
+</tr>
+<tr class="odd">
+<td><a href="https://github.com/Imago-SDRUK/Imago-EODH-Hack-2026/blob/main/tutorial/03_lst_sentinel3.ipynb"><code>03_lst_sentinel3.ipynb</code></a></td>
+<td>Imago Sentinel-3 LST heat indicators, ~1 km (MSOA)</td>
+<td>Available</td>
+</tr>
+<tr class="even">
+<td><a href="https://github.com/Imago-SDRUK/Imago-EODH-Hack-2026/blob/main/tutorial/04_lst_nceo.ipynb"><code>04_lst_nceo.ipynb</code></a></td>
+<td>NCEO LST, ~100 m (LSOA)</td>
+<td>Available</td>
+</tr>
+<tr class="odd">
+<td><a href="https://github.com/Imago-SDRUK/Imago-EODH-Hack-2026/blob/main/tutorial/05_eodh_data_access.ipynb"><code>05_eodh_data_access.ipynb</code></a></td>
+<td>Sentinel-2 ARD and Landsat LST, accessed through EODH</td>
+<td>Available</td>
+</tr>
+<tr class="even">
+<td><a href="https://github.com/Imago-SDRUK/Imago-EODH-Hack-2026/blob/main/tutorial/06_population_imd_acquire.ipynb"><code>06_population_imd_acquire.ipynb</code></a></td>
+<td>How the population and deprivation tables were built (you don’t need to run it)</td>
+<td>Available</td>
+</tr>
+<tr class="odd">
+<td><a href="https://github.com/Imago-SDRUK/Imago-EODH-Hack-2026/blob/main/tutorial/07_population_imd_explore.ipynb"><code>07_population_imd_explore.ipynb</code></a></td>
+<td>Exploring the population and deprivation tables and matching them with greenspace</td>
+<td>Available</td>
+</tr>
+</tbody>
+</table>
+<p>Supporting tables in <code>data/</code>: North East LSOA boundaries and population/deprivation tables (LSOA and MSOA), with column definitions in <a href="https://github.com/Imago-SDRUK/Imago-EODH-Hack-2026/blob/main/data/VARIABLES.md"><code>VARIABLES.md</code></a>. See the <a href="./datasets.html">Data page</a> for the full dataset list.</p>
+<p>You don’t need a GitHub account to view them: open a notebook on GitHub to read it, or use <strong>Code → Download ZIP</strong> on the repository page. The notebooks are designed to run in the EODH workspaces, where the data are preloaded.</p>
 <hr>
 </section>
 <section id="earth-observation-data-hub" class="level2 unnumbered">

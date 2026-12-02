@@ -62,7 +62,7 @@ See the [Case Study](casestudy.qmd) for counts by local authority.
 -   Choose a pilot area containing both hot and cool MSOAs and find hotspots within it at 100 m, using the **Imago 100 m LSOA product** or the **NCEO 100 m pixels**, instead of treating whole MSOAs as hot or cool.
 -   At North East scale, compare hotspot features in city centres, towns and rural areas.
 
-**By 16:00:** The hottest and coolest areas, a side-by-side comparison of their surface cover and built-up density, and three or four examples illustrated with Sentinel-2 imagery.
+**By 15:30:** The hottest and coolest areas, a side-by-side comparison of their surface cover and built-up density, and three or four examples illustrated with Sentinel-2 imagery.
 :::
 
 ------------------------------------------------------------------------
@@ -91,7 +91,7 @@ See the [Case Study](casestudy.qmd) for counts by local authority.
 -   Estimate the LST–NDVI relationship at 100 m, using the **NCEO 100 m pixels** against NDVI resampled to 100 m, or the **Imago 100 m LSOA product**, and check whether it holds at both scales and both times of day.
 -   At North East scale, test whether the relationship differs between urban and rural areas.
 
-**By 16:00:** A plot of the LST–NDVI relationship for day and night, and a map of places that are hotter than their greenness predicts, with a short note on why for two or three of them.
+**By 15:30:** A plot of the LST–NDVI relationship for day and night, and a map of places that are hotter than their greenness predicts, with a short note on why for two or three of them.
 :::
 
 ------------------------------------------------------------------------
@@ -119,7 +119,7 @@ See the [Case Study](casestudy.qmd) for counts by local authority.
 -   Work at LSOA level with the **Imago 100 m LSOA product**, joined directly to greenspace and the LSOA table.
 -   Use the **NCEO 100 m pixels** to look at day-to-day variation during hot spells in specific neighbourhoods.
 
-**By 16:00:**
+**By 15:30:**
 
 -   Heat exposure gaps for two or three groups (for example most vs least deprived areas, older residents, social renters).
 -   A simple model showing how each gap changes once greenspace is accounted for.

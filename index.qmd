@@ -12,7 +12,7 @@ The hackathon is organised by [**Imago: Data Service for Imagery**](https://imag
 
 ::: p2p-fact
 [Time]{.p2p-fact-label}\
-[10:00 – 16:00]{.p2p-fact-value}
+[10:00 – 16:30]{.p2p-fact-value}
 :::
 
 ::: p2p-fact
@@ -46,7 +46,7 @@ Attendance at **both preparation meetings** is essential for the day to run smoo
 |------------------------|------------------------|------------------------|
 | [**Mon 30 November** · 11:00-13:00](preparation.qmd) | Team meeting: meet your team and chose your problem statement | All participants (email input possible if you can't attend) |
 | [**Wed 2 December** · 11:00–12:00](eodh-start.qmd) | EODH pre-meeting: introducing the workspace and starter scripts | All participants |
-| [**Wed 9 December** · 10:00–16:00](workshop.qmd) | **Hackathon day** in Newcastle | All participants |
+| [**Wed 9 December** · 10:00–16:30](workshop.qmd) | **Hackathon day** in Newcastle | All participants |
 | **Thu 10 December** | Imago Annual Summit, Newcastle | Optional — details to follow |
 
 ------------------------------------------------------------------------

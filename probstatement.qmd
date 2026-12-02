@@ -1,11 +1,11 @@
-# Hackathon Challenges {.unnumbered}
+# Themes {.unnumbered}
 
-Over one day, your team will tackle a real local question about **urban heat and greenspace** using Earth observation data. Each team chooses **one** of the three problem statements below and confirms its choice at the [team meeting on Monday 30 November](preparation.qmd). The strongest outputs will answer a question someone in a council or public health team actually needs answered, and be honest about what the data can and can't show.
+Over one day, your team will tackle a real local question about **urban heat and greenspace** using Earth observation data. Each team has been assigned **one** of the three themes below. The strongest outputs will answer a question someone in a council or public health team actually needs answered, and be honest about what the data can and can't show.
 
-All teams work in their **EODH workspace** with the datasets listed on the [Data page](datasets.qmd). Every dataset is available to every team: each problem statement suggests a core set and other options, but you are free to mix them.
+All teams work in their **EODH workspace** with the datasets listed on the [Data page](datasets.qmd). Every dataset is available to every team: each theme suggests a core set and other options, but you are free to mix them.
 
 ::: callout-note
-Given the short timeframe, using datasets beyond those provided is generally discouraged. If you have a specific source in mind, check with the organisers at the 30 November or 2 December meeting.
+Given the short timeframe, using datasets beyond those provided is generally discouraged. If you have a specific source in mind, check with your team's Imago mentor first.
 :::
 
 ------------------------------------------------------------------------
@@ -31,8 +31,8 @@ See the [Case Study](casestudy.qmd) for counts by local authority.
 ::: callout-important
 **Choosing your scale**
 
--   **Few areas at MSOA level in Newcastle.** With only 34 MSOAs, a correlation or model at MSOA level rests on 34 points, and splitting them into groups leaves very few in each. If you stay in Newcastle and want to estimate a relationship (challenges 2 and 3), work at **LSOA** level (180 areas), or scale up to the **North East** (253 MSOAs, 1,257 LSOAs).
--   **Comparisons work well in Newcastle.** Picking out the hottest and coolest few MSOAs from 34 (challenge 1) is manageable. Scaling up adds town and rural contrasts rather than statistical power.
+-   **Few areas at MSOA level in Newcastle.** With only 34 MSOAs, a correlation or model at MSOA level rests on 34 points, and splitting them into groups leaves very few in each. If you stay in Newcastle and want to estimate a relationship (*Greenspace and cooling* and *Unequal exposure*), work at **LSOA** level (180 areas), or scale up to the **North East** (253 MSOAs, 1,257 LSOAs).
+-   **Comparisons work well in Newcastle.** Picking out the hottest and coolest few MSOAs from 34 (*Urban heat*) is manageable. Scaling up adds town and rural contrasts rather than statistical power.
 -   **Keep pixels local.** The NCEO 100 m data are daily files across five summers. At North East scale that is a lot of data to process in a day without parallel computing. Use the Imago MSOA and LSOA products for the North East, and the pixels for Newcastle or a smaller pilot area.
 :::
 

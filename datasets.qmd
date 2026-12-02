@@ -1,10 +1,10 @@
 # Data {.unnumbered}
 
-This page lists the datasets for the hackathon and where to find documentation. The [challenges](probstatement.qmd) describe what the data are for; read both before the [team meeting on 30 November](preparation.qmd).
+This page lists the datasets for the hackathon and where to find documentation. The [themes](probstatement.qmd) describe what the data are for.
 
 ::: callout-note
 **Final data list**\
-These are the datasets for the day. Some Imago indicators are still being produced (marked *in production*); everything will be loaded into your team's EODH workspace before the [EODH workspace introduction on 2 December](preparation.qmd).
+These are the datasets for the day. Some Imago indicators are still being produced (marked *in production*); everything will be loaded into your team's EODH workspace by the end of Thursday 3 December.
 :::
 
 The data fall into three groups: **Imago products** already summarised to policy geographies, **pixel-level Earth observation data** for teams who want to build their own indicators, and **supporting layers** loaded for every team as context.
@@ -33,7 +33,7 @@ The data fall into three groups: **Imago products** already summarised to policy
 
 ## 1. Data Access {.unnumbered}
 
-All hackathon data will be in your team's **EODH workspace**, ready to open in a Python Jupyter notebook. Set up your account by following [Getting Started with EODH](eodh-start.qmd) before the [2 December session](preparation.qmd). The EODH platform does not display uploaded datasets as maps, so plan to view them in a notebook.
+All hackathon data will be in your team's **EODH workspace**, ready to open in a Python Jupyter notebook. Set up your account by following [Getting Started with EODH](eodh-start.qmd). The EODH platform does not display uploaded datasets as maps, so plan to view them in a notebook.
 
 ::: callout-tip
 **Starter notebooks**\
@@ -83,7 +83,7 @@ Loaded for every team as context:
   - `ne_msoa_population_imd.csv` (253 MSOAs): the same aggregated to MSOA, with population-weighted deprivation scores and the share of residents in England's most deprived 20% of LSOAs.
   - `ne_population_imd_variables.csv`: a description of every column. Full definitions are in [`data/VARIABLES.md`](https://github.com/Imago-SDRUK/Imago-EODH-Hack-2026/blob/main/data/VARIABLES.md).
 
-These tables are in the [`data/`](https://github.com/Imago-SDRUK/Imago-EODH-Hack-2026/tree/main/data) folder of the repository and will be in your workspace. In [`tutorial/`](https://github.com/Imago-SDRUK/Imago-EODH-Hack-2026/tree/main/tutorial), `06_population_imd_acquire.ipynb` shows step by step how they were made, and `07_population_imd_explore.ipynb` has starter plots, maps and a worked example of matching them with the Imago greenspace product.
+These tables are in the [`data/`](https://github.com/Imago-SDRUK/Imago-EODH-Hack-2026/tree/main/data) folder of the repository and will be in your workspace. The starter notebooks that build and explore them are listed on the [Resources](resources.qmd#hackathon-notebooks-and-data) page.
 
 ### 2.4 Joining the data {.unnumbered}
 

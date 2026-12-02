@@ -1,0 +1,18 @@
+# Before the Day {#sec-before .unnumbered}
+
+Everything you need to do before **Wednesday 9 December**. Team workspaces, with the hackathon data and starter notebooks loaded, will be ready on EODH by the **end of Thursday 3 December**.
+
+::: callout-important
+## Checklist
+
+1.  **Create your EODH account** with a GitHub, Google or Microsoft login. See [Getting Started with EODH](eodh-start.qmd).
+2.  **Fill in the [Hackathon Participant Agreement form](https://forms.cloud.microsoft/e/LKbpV9V1Sf){target="_blank"}**, including the email linked to your EODH account, so we can add you to your team's workspace.
+3.  **Open your team's workspace** and launch Jupyter (from Friday 4 December).
+4.  **Run a starter notebook** from start to finish. Tell your mentor straight away if anything doesn't work.
+5.  **Read your [theme](probstatement.qmd)** and the [Data](datasets.qmd) page.
+6.  **Agree one focused question** with your team and Imago mentor.
+:::
+
+Missed the EODH workspace introduction on 2 December? Watch the [recording and slides](preparation.qmd#eodh-workspace-introduction-wednesday-2-december).
+
+**Need help?** Data and notebooks: your team's Imago mentor. EODH accounts: see [Getting Started with EODH](eodh-start.qmd), or ask your mentor. Logistics: **Brigid Bell**, [brigid.bell\@liverpool.ac.uk](mailto:brigid.bell@liverpool.ac.uk).

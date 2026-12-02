@@ -1,10 +1,10 @@
 # Getting Started with EODH {#sec-eodh .unnumbered}
 
-On the day, all teams work in the **Earth Observation Data Hub (EODH)**. Please complete **Steps 1–2 before the [EODH workspace introduction on Wednesday 2 December](preparation.qmd)**, so that the session can focus on data and notebooks rather than logins.
+On the day, all teams work in the **Earth Observation Data Hub (EODH)**. Set up your account and check you can open your team's workspace **before 9 December**.
 
 ::: callout-tip
 **In short**\
-Create an EODH account with your GitHub, Google (Gmail) or Microsoft login → tell us the email you used → we add you to your team's workspace → open a notebook.
+Create an EODH account with your GitHub, Google (Gmail) or Microsoft login → fill in the [Hackathon Participant Agreement form](https://forms.cloud.microsoft/e/LKbpV9V1Sf){target="_blank"} with the email you used → we add you to your team's workspace → open a notebook.
 :::
 
 ------------------------------------------------------------------------
@@ -20,8 +20,6 @@ The EODH has three access levels:
 | **User account + billing account** | Create and manage your own workspaces, plus commercial data, hosted notebooks, storage and workflows. | **No** — the organisers handle workspaces |
 
 You only need a **user account**. The organisers will set up team workspaces and add you to yours.
-
-<!-- TODO: confirm with EODH that hackathon workspaces cover hosted notebooks for all members, and who is the workspace owner -->
 
 ------------------------------------------------------------------------
 
@@ -40,24 +38,18 @@ Notes for each provider:
 
 ::: callout-warning
 **Using a work Microsoft account?**\
-Council and NHS IT approval can take time. If you plan to sign in with a work Microsoft account, **start before 30 November**, or use a personal GitHub or Gmail account instead.
+Council and NHS IT approval can take time. If it hasn't come through, use a personal GitHub or Gmail account instead.
 :::
+
+Once your account exists, give the email linked to it in the [**Hackathon Participant Agreement form**](https://forms.cloud.microsoft/e/LKbpV9V1Sf){target="_blank"}, so we can add you to your team's workspace.
 
 Full guide: [EODH — User accounts](https://docs.eodatahub.org.uk/Getting-Started/user-accounts/)
 
 ------------------------------------------------------------------------
 
-## Step 2 — Send us your account email {.unnumbered}
+## Step 2 — Open a notebook in your workspace {.unnumbered}
 
-Once your account exists, send the **email address linked to your EODH account** to the organisers so we can add you to your team's workspace.
-
-<!-- TODO: add who to send this to (form or email) and a deadline, e.g. Fri 27 November -->
-
-------------------------------------------------------------------------
-
-## Step 3 — Open a notebook in your workspace {.unnumbered}
-
-When you've been added to a workspace (we'll walk through this on 2 December):
+Once you've been added to your workspace (ready by the end of Thursday 3 December; see the [2 December recording](preparation.qmd#eodh-workspace-introduction-wednesday-2-december) for a walkthrough):
 
 1.  From the EODH homepage, open **Notebooks** in the navigation bar and sign in if prompted.
 2.  Click **Start My Server**.
@@ -74,12 +66,12 @@ Full guide: [EODH — Notebook service](https://docs.eodatahub.org.uk/Analysts/n
 
 ------------------------------------------------------------------------
 
-## Step 4 — Explore before the day (optional) {.unnumbered}
+## Step 3 — Explore before the day (optional) {.unnumbered}
 
 -   [**Resource catalogue: data discovery**](https://docs.eodatahub.org.uk/Explorers/resource-catalogue/data-discovery/): search and browse what's on the Hub (no login needed).
 -   [**Setup walkthrough**](https://docs.eodatahub.org.uk/training-materials/walkthrough/0_202502_setup/), then the [discovery](https://docs.eodatahub.org.uk/training-materials/walkthrough/1_202502_discovery/), [processing](https://docs.eodatahub.org.uk/training-materials/walkthrough/2_202502_processing/) and [visualisation](https://docs.eodatahub.org.uk/training-materials/walkthrough/3_202502_datavis/) walkthroughs.
--   **Heat-relevant examples:** [Mapping land surface temperature across the UK](https://docs.eodatahub.org.uk/training-materials/examples/mapping-lst-uk/) and [Landsat land surface temperature](https://docs.eodatahub.org.uk/training-materials/examples/landsat_lst/). These are good starting points for the *Urban heat* and *Greenspace and cooling* challenges.
+-   **Heat-relevant examples:** [Mapping land surface temperature across the UK](https://docs.eodatahub.org.uk/training-materials/examples/mapping-lst-uk/) and [Landsat land surface temperature](https://docs.eodatahub.org.uk/training-materials/examples/landsat_lst/). These are good starting points for the *Urban heat* and *Greenspace and cooling* themes.
 -   [**`pyeodh`**](https://docs.eodatahub.org.uk/Developers/tools/pyeodh/), the Python client for EODH APIs.
 -   Prefer desktop GIS? EODH can also be reached from [QGIS](https://docs.eodatahub.org.uk/Explorers/access-points/QGIS/) and [ArcGIS](https://docs.eodatahub.org.uk/Explorers/access-points/arcgis-setup/).
 
-**Stuck?** See the [EODH FAQs](https://docs.eodatahub.org.uk/Help/faqs/) and [cheat sheet](https://docs.eodatahub.org.uk/Help/cheat-sheet/), or bring your question to the 2 December session.
+**Stuck?** See the [EODH FAQs](https://docs.eodatahub.org.uk/Help/faqs/) and [cheat sheet](https://docs.eodatahub.org.uk/Help/cheat-sheet/), or ask your team's Imago mentor.

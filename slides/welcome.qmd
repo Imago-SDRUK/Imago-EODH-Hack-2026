@@ -176,13 +176,13 @@ Is exposure to day and night heat unequal across social groups, and how much is 
 
 [Does green cool?<br>Greenspace and cooling]{.challenge}
 
-[Imago mentors]{.mlabel}
+[Imago mentor]{.mlabel}
 
-[Maria, Reza, Rachel]{.mname}
+[Ron]{.mname}
 
 [On the day]{.mlabel}
 
-[Ron, Rachel]{.mname}
+[Rachel, Maria]{.mname}
 ::::
 
 :::: {.card .team .t-lav}

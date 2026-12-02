@@ -1,6 +1,6 @@
 # The Hackathon Day {#sec-workshop .unnumbered}
 
-**Wednesday 9 December 2026 · 10:00–16:00 · Faraday Room, The Catalyst, Newcastle upon Tyne**
+**Wednesday 9 December 2026 · 10:00–16:30 · Faraday Room, The Catalyst, Newcastle upon Tyne**
 
 A collaborative, fast-paced day working in small interdisciplinary teams on real-world local challenges, using Earth observation products from Imago and the EODH.
 
@@ -31,9 +31,9 @@ NE4 5TG
 | 10:30–12:30 | **Sprint 1** — scope, explore and build |
 | 12:30–13:15 | Lunch |
 | 13:15–13:30 | Mid-point stand-up (2 minutes per team) |
-| 13:30–15:00 | **Sprint 2** — build, refine and prepare to present |
-| 15:00–15:45 | Team presentations (7 min + 2 min Q&A) |
-| 15:45–16:00 | Feedback from policy partners and close |
+| 13:30–15:30 | **Sprint 2** — build, refine and prepare to present |
+| 15:30–16:10 | Team presentations (7 min + 2 min Q&A) |
+| 16:10–16:30 | Feedback from policy partners and close |
 
 ------------------------------------------------------------------------
 
@@ -53,11 +53,11 @@ Teams agree a focused question within their problem statement, explore the data 
 
 Each team gives a two-minute update: what question you're answering, what's working and what's blocking you.
 
-### 13:30–15:00 — Sprint 2 {.unnumbered}
+### 13:30–15:30 — Sprint 2 {.unnumbered}
 
 Finish the analysis, make the output readable for a non-technical audience and prepare a short presentation.
 
-### 15:00–16:00 — Presentations and close {.unnumbered}
+### 15:30–16:30 — Presentations and close {.unnumbered}
 
 Each team presents for **7 minutes** with **2 minutes of questions**. Policy partners reflect on which outputs feel most useful and how they might be taken forward.
 

@@ -24,7 +24,7 @@ format:
 [An Earth Observation Hackathon]{.lead .subtle}
 
 ::: title-meta
-**Hackathon day:** Wednesday 9 December, 10:00–16:00 · Faraday Room, The Catalyst, Newcastle Helix
+**Hackathon day:** Wednesday 9 December, 10:00–16:30 · Faraday Room, The Catalyst, Newcastle Helix
 
 **Today:** Elisabetta Pietrostefani (Imago) · Dylan Pilling (EODH) · Munazza Usmani (Imago)
 :::
@@ -314,7 +314,7 @@ The 100 m pixel data are large: keep pixel work to Newcastle or a pilot area. Id
 
 ## {.dark background-gradient="linear-gradient(180deg, #4a4a49 0%, #767a89 55%, #8C91A8 100%)"}
 
-[See you in Newcastle · Wednesday 9 December · 10:00–16:00]{.kicker}
+[See you in Newcastle · Wednesday 9 December · 10:00–16:30]{.kicker}
 
 [Questions?]{.big}
 

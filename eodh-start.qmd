@@ -78,7 +78,7 @@ Full guide: [EODH — Notebook service](https://docs.eodatahub.org.uk/Analysts/n
 
 -   [**Resource catalogue: data discovery**](https://docs.eodatahub.org.uk/Explorers/resource-catalogue/data-discovery/): search and browse what's on the Hub (no login needed).
 -   [**Setup walkthrough**](https://docs.eodatahub.org.uk/training-materials/walkthrough/0_202502_setup/), then the [discovery](https://docs.eodatahub.org.uk/training-materials/walkthrough/1_202502_discovery/), [processing](https://docs.eodatahub.org.uk/training-materials/walkthrough/2_202502_processing/) and [visualisation](https://docs.eodatahub.org.uk/training-materials/walkthrough/3_202502_datavis/) walkthroughs.
--   **Heat-relevant examples:** [Mapping land surface temperature across the UK](https://docs.eodatahub.org.uk/training-materials/examples/mapping-lst-uk/) and [Landsat land surface temperature](https://docs.eodatahub.org.uk/training-materials/examples/landsat_lst/). These are good starting points for the *What makes a hotspot?* and *Does green cool?* challenges.
+-   **Heat-relevant examples:** [Mapping land surface temperature across the UK](https://docs.eodatahub.org.uk/training-materials/examples/mapping-lst-uk/) and [Landsat land surface temperature](https://docs.eodatahub.org.uk/training-materials/examples/landsat_lst/). These are good starting points for the *Urban heat* and *Greenspace and cooling* challenges.
 -   [**`pyeodh`**](https://docs.eodatahub.org.uk/Developers/tools/pyeodh/), the Python client for EODH APIs.
 -   Prefer desktop GIS? EODH can also be reached from [QGIS](https://docs.eodatahub.org.uk/Explorers/access-points/QGIS/) and [ArcGIS](https://docs.eodatahub.org.uk/Explorers/access-points/arcgis-setup/).
 

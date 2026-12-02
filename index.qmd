@@ -47,13 +47,13 @@ Attendance at **both preparation meetings** is essential for the day to run smoo
 | [**Mon 30 November** · 11:00-13:00](preparation.qmd) | Team meeting: meet your team and chose your problem statement | All participants (email input possible if you can't attend) |
 | [**Wed 2 December** · 11:00–12:00](eodh-start.qmd) | EODH pre-meeting: introducing the workspace and starter scripts | All participants |
 | [**Wed 9 December** · 10:00–16:30](workshop.qmd) | **Hackathon day** in Newcastle | All participants |
-| **Thu 10 December** | Imago Annual Summit, Newcastle | Optional — details to follow |
+| **Thu 10 December** | Imago Annual Summit, Newcastle | |
 
 ------------------------------------------------------------------------
 
-## Register {.unnumbered}
+## Registration {.unnumbered}
 
-Registration is through [**Eventbrite**](https://www.eventbrite.com/e/from-pixels-to-policy-an-earth-observation-hackathon-tickets-2003542936858). Places are limited so that teams stay small and balanced.
+Registration is now **closed**.
 
 To find out more, contact **Brigid Bell** at [brigid.bell\@liverpool.ac.uk](mailto:brigid.bell@liverpool.ac.uk).
 

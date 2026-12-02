@@ -2,16 +2,13 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.36">
+<meta name="generator" content="quarto-1.8.26">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
 <title>Data – From Pixels to Policy: An Earth Observation Hackathon</title>
 <style>
-/* Default styles provided by pandoc.
-** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
-*/
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
 div.columns{display: flex; gap: min(4vw, 1.5em);}
@@ -38,14 +35,15 @@ ul.task-list li input[type="checkbox"] {
 <link href="./assets/Imago-logo.png" rel="icon" type="image/png">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/axe/axe-check.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-845c23b38eaddc0f92fda52bfe77a8c8.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-587c61ba64f3a5504c4d52d930310e48.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-cfa430b7423e8e76c37ea45e2c2bcd61.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-32d926d89701e24f8763addf48cbbfc8.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -432,7 +430,7 @@ Important
 <li><code>ne_population_imd_variables.csv</code>: a description of every column. Full definitions are in <a href="https://github.com/Imago-SDRUK/Imago-EODH-Hack-2026/blob/main/data/VARIABLES.md"><code>data/VARIABLES.md</code></a>.</li>
 </ul></li>
 </ul>
-<p>These tables are in the <a href="https://github.com/Imago-SDRUK/Imago-EODH-Hack-2026/tree/main/data"><code>data/</code></a> folder of the repository and will be in your workspace. The Python notebook that builds them, with step-by-step notes, is in <a href="https://github.com/Imago-SDRUK/Imago-EODH-Hack-2026/tree/main/scripts"><code>scripts/</code></a> if you want to see how they were made. Its last two sections have starter plots and worked examples of merging these tables with the Imago products.</p>
+<p>These tables are in the <a href="https://github.com/Imago-SDRUK/Imago-EODH-Hack-2026/tree/main/data"><code>data/</code></a> folder of the repository and will be in your workspace. In <a href="https://github.com/Imago-SDRUK/Imago-EODH-Hack-2026/tree/main/tutorial"><code>tutorial/</code></a>, <code>06_population_imd_acquire.ipynb</code> shows step by step how they were made, and <code>07_population_imd_explore.ipynb</code> has starter plots, maps and a worked example of matching them with the Imago greenspace product.</p>
 </section>
 <section id="joining-the-data" class="level3 unnumbered">
 <h3 class="unnumbered anchored" data-anchor-id="joining-the-data">2.4 Joining the data</h3>

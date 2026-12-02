@@ -3,9 +3,11 @@ project:
   output-dir: docs
   render:
     - "*.qmd"
+    - "!slides/"
   resources:
     - assets/video/hackathon-walkthrough.mp4
     - assets/video/hackathon-walkthrough-poster.jpg
+    - slides/welcome.html
 
 book:
   title: "From Pixels to Policy: An Earth Observation Hackathon"

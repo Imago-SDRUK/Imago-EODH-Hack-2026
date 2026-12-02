@@ -43,11 +43,11 @@ format:
 
 ```{=html}
 <table class="agenda">
-<tr class="now"><td>11:00</td><td><strong>Welcome &amp; housekeeping</strong></td><td>Imago · Elisabetta</td></tr>
-<tr class="next"><td>10 min</td><td><strong>Introduction to EODH</strong>: what the Hub is for, what it can do, and why use it to access and analyse Earth observation data</td><td>EODH · Dylan</td></tr>
-<tr><td>15 min</td><td><strong>Platform overview and demo</strong>: navigating the platform; workspaces, compute and storage; finding datasets such as Landsat and Sentinel-2; managing files, saving and exporting; limitations and good practice</td><td>EODH · Dylan</td></tr>
-<tr><td>20 min</td><td><strong>Hackathon workspaces, data and starter notebooks</strong>: an overview of the hackathon datasets, opening your workspace and launching Jupyter, and walking through the Python notebooks to load, explore, analyse and visualise the data</td><td>Imago · Munazza</td></tr>
-<tr><td></td><td><strong>Questions</strong></td><td>All</td></tr>
+<tr class="now"><td>11:00–11:05</td><td><strong>Welcome &amp; housekeeping</strong></td><td>Imago · Elisabetta</td></tr>
+<tr class="next"><td>11:05–11:15</td><td><strong>Introduction to EODH</strong>: what the Hub is for, what it can do, and why use it to access and analyse Earth observation data</td><td>EODH · Dylan</td></tr>
+<tr><td>11:15–11:30</td><td><strong>Platform overview and demo</strong>: navigating the platform; workspaces, compute and storage; finding datasets such as Landsat and Sentinel-2; managing files, saving and exporting; limitations and good practice</td><td>EODH · Dylan</td></tr>
+<tr><td>11:30–11:50</td><td><strong>Hackathon workspaces, data and starter notebooks</strong>: an overview of the hackathon datasets, opening your workspace and launching Jupyter, and walking through the Python notebooks to load, explore, analyse and visualise the data</td><td>Imago · Munazza</td></tr>
+<tr><td>11:50–12:00</td><td><strong>Questions</strong></td><td>All</td></tr>
 </table>
 ```
 

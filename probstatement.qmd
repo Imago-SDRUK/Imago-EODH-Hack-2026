@@ -38,12 +38,12 @@ See the [Case Study](casestudy.qmd) for counts by local authority.
 
 ------------------------------------------------------------------------
 
-## 1. What makes a hotspot? {.unnumbered}
+## 1. Urban heat {.unnumbered}
 
 ::: {.p2p-card}
-**Theme:** Urban heat
+**Sub-question: What makes a hotspot?**
 
-**Question:** What sets the hottest neighbourhoods apart from the coolest in surface cover and built-up density? Start in Newcastle, then test whether the same features mark hotspots across the North East.
+**In detail:** What sets the hottest neighbourhoods apart from the coolest in surface cover and built-up density? Start in Newcastle, then test whether the same features mark hotspots across the North East.
 
 **Core data**
 
@@ -67,12 +67,12 @@ See the [Case Study](casestudy.qmd) for counts by local authority.
 
 ------------------------------------------------------------------------
 
-## 2. Does green cool? {.unnumbered}
+## 2. Greenspace and cooling {.unnumbered}
 
 ::: {.p2p-card .green}
-**Theme:** Greenspace and cooling
+**Sub-question: Does green cool?**
 
-**Question:** How strongly is vegetation linked to lower surface temperature, and where does that link break down? Does it hold beyond Newcastle, across the wider North East?
+**In detail:** How strongly is vegetation linked to lower surface temperature, and where does that link break down? Does it hold beyond Newcastle, across the wider North East?
 
 **Core data**
 
@@ -96,12 +96,12 @@ See the [Case Study](casestudy.qmd) for counts by local authority.
 
 ------------------------------------------------------------------------
 
-## 3. Who lives in the heat? {.unnumbered}
+## 3. Unequal exposure {.unnumbered}
 
 ::: {.p2p-card .blue}
-**Theme:** Unequal exposure
+**Sub-question: Who lives in the heat?**
 
-**Question:** Is exposure to daytime and night-time heat unequal across social groups, and how much of the gap is linked to differences in greenspace? Compare Newcastle with the North East as a whole.
+**In detail:** Is exposure to daytime and night-time heat unequal across social groups, and how much of the gap is linked to differences in greenspace? Compare Newcastle with the North East as a whole.
 
 **Core data**
 

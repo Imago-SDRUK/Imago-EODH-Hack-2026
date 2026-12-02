@@ -113,16 +113,16 @@ Policy and technical participants together, working in **EODH**.
 **The test:** what can these indicators tell a decision-maker, and where do they fall short?
 :::
 
-## Three challenges: you have been assigned one
+## Three themes: you have been assigned one
 
 ::: {.cards .c3}
 :::: {.card .t-orange}
 [1]{.num}
 []{.badge}
 
-[What makes a hotspot?]{.card-title}
+[Urban heat]{.card-title}
 
-[Urban heat]{.tag}
+[What makes a hotspot?]{.tag}
 
 What sets the hottest neighbourhoods apart from the coolest in surface cover and built-up density?
 ::::
@@ -131,9 +131,9 @@ What sets the hottest neighbourhoods apart from the coolest in surface cover and
 [2]{.num}
 []{.badge}
 
-[Does green cool?]{.card-title}
+[Greenspace and cooling]{.card-title}
 
-[Greenspace and cooling]{.tag}
+[Does green cool?]{.tag}
 
 How strongly is vegetation linked to lower surface temperature, and where does that link break down?
 ::::
@@ -142,9 +142,9 @@ How strongly is vegetation linked to lower surface temperature, and where does t
 [3]{.num}
 []{.badge}
 
-[Who lives in the heat?]{.card-title}
+[Unequal exposure]{.card-title}
 
-[Unequal exposure]{.tag}
+[Who lives in the heat?]{.tag}
 
 Is exposure to day and night heat unequal across social groups, and how much is linked to greenspace?
 ::::
@@ -162,7 +162,7 @@ Is exposure to day and night heat unequal across social groups, and how much is 
 
 [Confirmed]{.status .ok}
 
-[What makes a hotspot?<br>Urban heat]{.challenge}
+[Urban heat<br>What makes a hotspot?]{.challenge}
 
 [Imago mentor]{.mlabel}
 
@@ -174,7 +174,7 @@ Is exposure to day and night heat unequal across social groups, and how much is 
 
 [May merge]{.status .tbc}
 
-[Does green cool?<br>Greenspace and cooling]{.challenge}
+[Greenspace and cooling<br>Does green cool?]{.challenge}
 
 [Imago mentor]{.mlabel}
 
@@ -190,7 +190,7 @@ Is exposure to day and night heat unequal across social groups, and how much is 
 
 [May merge]{.status .tbc}
 
-[Who lives in the heat?<br>Unequal exposure]{.challenge}
+[Unequal exposure<br>Who lives in the heat?]{.challenge}
 
 [Imago mentor]{.mlabel}
 
@@ -202,7 +202,7 @@ Is exposure to day and night heat unequal across social groups, and how much is 
 
 [Confirmed]{.status .ok}
 
-[Who lives in the heat?<br>Unequal exposure]{.challenge}
+[Unequal exposure<br>Who lives in the heat?]{.challenge}
 
 [Imago mentor]{.mlabel}
 

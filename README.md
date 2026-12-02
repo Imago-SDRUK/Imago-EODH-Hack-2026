@@ -8,7 +8,7 @@ Website and materials for **From Pixels to Policy: An Earth Observation Hackatho
 Organised by [Imago: Data Service for Imagery](https://imago.ac.uk/) in collaboration with the [Earth Observation Data Hub (EODH)](https://eodatahub.org.uk/) and the North East Data Network at [Insights North East (INE)](https://insightsnortheast.co.uk/).
 
 🌐 **Website:** <https://imago-sdruk.github.io/Imago-EODH-Hack-2026>
-🎟️ **Register:** [Eventbrite](https://www.eventbrite.com/e/from-pixels-to-policy-an-earth-observation-hackathon-tickets-2003542936858)
+🎟️ **Registration:** now closed
 
 
 ## 🧱 Building the website

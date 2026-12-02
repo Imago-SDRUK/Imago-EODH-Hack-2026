@@ -24,17 +24,17 @@
     "href": "index.html#event-at-a-glance",
     "title": "From Pixels to Policy: An Earth Observation Hackathon",
     "section": "Event at a Glance",
-    "text": "Event at a Glance\nAttendance at both preparation meetings is essential for the day to run smoothly. Click any row for details.\n\n\n\nWhen\nWhat\nWho\n\n\n\n\nMon 30 November · 11:00-13:00\nTeam meeting: meet your team and chose your problem statement\nAll participants (email input possible if you can’t attend)\n\n\nWed 2 December · 11:00–12:00\nEODH pre-meeting: introducing the workspace and starter scripts\nAll participants\n\n\nWed 9 December · 10:00–16:30\nHackathon day in Newcastle\nAll participants\n\n\nThu 10 December\nImago Annual Summit, Newcastle\nOptional — details to follow",
+    "text": "Event at a Glance\nAttendance at both preparation meetings is essential for the day to run smoothly. Click any row for details.\n\n\n\nWhen\nWhat\nWho\n\n\n\n\nMon 30 November · 11:00-13:00\nTeam meeting: meet your team and chose your problem statement\nAll participants (email input possible if you can’t attend)\n\n\nWed 2 December · 11:00–12:00\nEODH pre-meeting: introducing the workspace and starter scripts\nAll participants\n\n\nWed 9 December · 10:00–16:30\nHackathon day in Newcastle\nAll participants\n\n\nThu 10 December\nImago Annual Summit, Newcastle",
     "crumbs": [
       "Welcome"
     ]
   },
   {
-    "objectID": "index.html#register",
-    "href": "index.html#register",
+    "objectID": "index.html#registration",
+    "href": "index.html#registration",
     "title": "From Pixels to Policy: An Earth Observation Hackathon",
-    "section": "Register",
-    "text": "Register\nRegistration is through Eventbrite. Places are limited so that teams stay small and balanced.\nTo find out more, contact Brigid Bell at brigid.bell@liverpool.ac.uk.",
+    "section": "Registration",
+    "text": "Registration\nRegistration is now closed.\nTo find out more, contact Brigid Bell at brigid.bell@liverpool.ac.uk.",
     "crumbs": [
       "Welcome"
     ]
@@ -232,7 +232,7 @@
     "href": "eodh-start.html#step-4-explore-before-the-day-optional",
     "title": "Getting Started with EODH",
     "section": "Step 4 — Explore before the day (optional)",
-    "text": "Step 4 — Explore before the day (optional)\n\nResource catalogue: data discovery: search and browse what’s on the Hub (no login needed).\nSetup walkthrough, then the discovery, processing and visualisation walkthroughs.\nHeat-relevant examples: Mapping land surface temperature across the UK and Landsat land surface temperature. These are good starting points for the What makes a hotspot? and Does green cool? challenges.\npyeodh, the Python client for EODH APIs.\nPrefer desktop GIS? EODH can also be reached from QGIS and ArcGIS.\n\nStuck? See the EODH FAQs and cheat sheet, or bring your question to the 2 December session.",
+    "text": "Step 4 — Explore before the day (optional)\n\nResource catalogue: data discovery: search and browse what’s on the Hub (no login needed).\nSetup walkthrough, then the discovery, processing and visualisation walkthroughs.\nHeat-relevant examples: Mapping land surface temperature across the UK and Landsat land surface temperature. These are good starting points for the Urban heat and Greenspace and cooling challenges.\npyeodh, the Python client for EODH APIs.\nPrefer desktop GIS? EODH can also be reached from QGIS and ArcGIS.\n\nStuck? See the EODH FAQs and cheat sheet, or bring your question to the 2 December session.",
     "crumbs": [
       "The Hackathon Day",
       "Getting Started with EODH"
@@ -259,31 +259,31 @@
     ]
   },
   {
-    "objectID": "probstatement.html#what-makes-a-hotspot",
-    "href": "probstatement.html#what-makes-a-hotspot",
+    "objectID": "probstatement.html#urban-heat",
+    "href": "probstatement.html#urban-heat",
     "title": "Hackathon Challenges",
-    "section": "1. What makes a hotspot?",
-    "text": "1. What makes a hotspot?\n\nTheme: Urban heat\nQuestion: What sets the hottest neighbourhoods apart from the coolest in surface cover and built-up density? Start in Newcastle, then test whether the same features mark hotspots across the North East.\nCore data\n\nImago Sentinel-3 heat indicators (MSOA), summer daytime, to pick out the hottest and coolest MSOAs.\nSentinel-2 summer composite (10 m), to describe them: vegetation (NDVI), built-up surfaces (NDBI) and water (NDWI).\n\nOther options\n\nImago greenspace (LSOA) for share green.\nHadUK-Grid air temperature (MSOA), to test whether hot surfaces also mean hot air.\nNight-time Sentinel-3 indicators, to check whether daytime hotspots stay hot at night.\nPopulation and deprivation table, to see who lives in the hotspots.\n\nGo further\n\nChoose a pilot area containing both hot and cool MSOAs and find hotspots within it at 100 m, using the Imago 100 m LSOA product or the NCEO 100 m pixels, instead of treating whole MSOAs as hot or cool.\nAt North East scale, compare hotspot features in city centres, towns and rural areas.\n\nBy 15:30: The hottest and coolest areas, a side-by-side comparison of their surface cover and built-up density, and three or four examples illustrated with Sentinel-2 imagery.",
+    "section": "1. Urban heat",
+    "text": "1. Urban heat\n\nSub-question: What makes a hotspot?\nIn detail: What sets the hottest neighbourhoods apart from the coolest in surface cover and built-up density? Start in Newcastle, then test whether the same features mark hotspots across the North East.\nCore data\n\nImago Sentinel-3 heat indicators (MSOA), summer daytime, to pick out the hottest and coolest MSOAs.\nSentinel-2 summer composite (10 m), to describe them: vegetation (NDVI), built-up surfaces (NDBI) and water (NDWI).\n\nOther options\n\nImago greenspace (LSOA) for share green.\nHadUK-Grid air temperature (MSOA), to test whether hot surfaces also mean hot air.\nNight-time Sentinel-3 indicators, to check whether daytime hotspots stay hot at night.\nPopulation and deprivation table, to see who lives in the hotspots.\n\nGo further\n\nChoose a pilot area containing both hot and cool MSOAs and find hotspots within it at 100 m, using the Imago 100 m LSOA product or the NCEO 100 m pixels, instead of treating whole MSOAs as hot or cool.\nAt North East scale, compare hotspot features in city centres, towns and rural areas.\n\nBy 15:30: The hottest and coolest areas, a side-by-side comparison of their surface cover and built-up density, and three or four examples illustrated with Sentinel-2 imagery.",
     "crumbs": [
       "Hackathon Challenges"
     ]
   },
   {
-    "objectID": "probstatement.html#does-green-cool",
-    "href": "probstatement.html#does-green-cool",
+    "objectID": "probstatement.html#greenspace-and-cooling",
+    "href": "probstatement.html#greenspace-and-cooling",
     "title": "Hackathon Challenges",
-    "section": "2. Does green cool?",
-    "text": "2. Does green cool?\n\nTheme: Greenspace and cooling\nQuestion: How strongly is vegetation linked to lower surface temperature, and where does that link break down? Does it hold beyond Newcastle, across the wider North East?\nCore data\n\nImago Sentinel-3 heat indicators (MSOA), day and night.\nNDVI from the Sentinel-2 summer composite, averaged for each area.\nImago greenspace (LSOA) as share green, rolled up to MSOA.\n\nOther options\n\nImago Sentinel-3 heat indicators at LSOA.\nHadUK-Grid air temperature (MSOA), to see whether greener areas also have cooler air.\nPopulation and deprivation table, to describe the places where green doesn’t cool.\n\nGo further\n\nEstimate the LST–NDVI relationship at 100 m, using the NCEO 100 m pixels against NDVI resampled to 100 m, or the Imago 100 m LSOA product, and check whether it holds at both scales and both times of day.\nAt North East scale, test whether the relationship differs between urban and rural areas.\n\nBy 15:30: A plot of the LST–NDVI relationship for day and night, and a map of places that are hotter than their greenness predicts, with a short note on why for two or three of them.",
+    "section": "2. Greenspace and cooling",
+    "text": "2. Greenspace and cooling\n\nSub-question: Does green cool?\nIn detail: How strongly is vegetation linked to lower surface temperature, and where does that link break down? Does it hold beyond Newcastle, across the wider North East?\nCore data\n\nImago Sentinel-3 heat indicators (MSOA), day and night.\nNDVI from the Sentinel-2 summer composite, averaged for each area.\nImago greenspace (LSOA) as share green, rolled up to MSOA.\n\nOther options\n\nImago Sentinel-3 heat indicators at LSOA.\nHadUK-Grid air temperature (MSOA), to see whether greener areas also have cooler air.\nPopulation and deprivation table, to describe the places where green doesn’t cool.\n\nGo further\n\nEstimate the LST–NDVI relationship at 100 m, using the NCEO 100 m pixels against NDVI resampled to 100 m, or the Imago 100 m LSOA product, and check whether it holds at both scales and both times of day.\nAt North East scale, test whether the relationship differs between urban and rural areas.\n\nBy 15:30: A plot of the LST–NDVI relationship for day and night, and a map of places that are hotter than their greenness predicts, with a short note on why for two or three of them.",
     "crumbs": [
       "Hackathon Challenges"
     ]
   },
   {
-    "objectID": "probstatement.html#who-lives-in-the-heat",
-    "href": "probstatement.html#who-lives-in-the-heat",
+    "objectID": "probstatement.html#unequal-exposure",
+    "href": "probstatement.html#unequal-exposure",
     "title": "Hackathon Challenges",
-    "section": "3. Who lives in the heat?",
-    "text": "3. Who lives in the heat?\n\nTheme: Unequal exposure\nQuestion: Is exposure to daytime and night-time heat unequal across social groups, and how much of the gap is linked to differences in greenspace? Compare Newcastle with the North East as a whole.\nCore data\n\nImago Sentinel-3 heat indicators (MSOA), day and night.\nImago greenspace (LSOA) and NDVI from Sentinel-2.\nThe population and deprivation table (LSOA), aggregated to MSOA and weighted by population.\n\nOther options\n\nHadUK-Grid air temperature (MSOA), including heat extremes, as a measure closer to what people feel. It also has cold extremes, so you can check whether the same groups are exposed to both heat and cold.\nImago Sentinel-3 heat indicators at LSOA.\n\nGo further\n\nWork at LSOA level with the Imago 100 m LSOA product, joined directly to greenspace and the LSOA table.\nUse the NCEO 100 m pixels to look at day-to-day variation during hot spells in specific neighbourhoods.\n\nBy 15:30:\n\nHeat exposure gaps for two or three groups (for example most vs least deprived areas, older residents, social renters).\nA simple model showing how each gap changes once greenspace is accounted for.\nA one-slide policy summary for Insights North East. It should note that these are area-level patterns, not measures of what individuals experience.\n\n\n\n\n\n\n\n\n\nNote\n\n\n\nOutputs and recognition\nAll participant contributions incorporated into future published work will be acknowledged. Selected outputs will be showcased as data stories in the Book of Imagery or on the Imago blog, and may be developed further with Imago and our partners after the event. See Outputs for what each team should produce.",
+    "section": "3. Unequal exposure",
+    "text": "3. Unequal exposure\n\nSub-question: Who lives in the heat?\nIn detail: Is exposure to daytime and night-time heat unequal across social groups, and how much of the gap is linked to differences in greenspace? Compare Newcastle with the North East as a whole.\nCore data\n\nImago Sentinel-3 heat indicators (MSOA), day and night.\nImago greenspace (LSOA) and NDVI from Sentinel-2.\nThe population and deprivation table (LSOA), aggregated to MSOA and weighted by population.\n\nOther options\n\nHadUK-Grid air temperature (MSOA), including heat extremes, as a measure closer to what people feel. It also has cold extremes, so you can check whether the same groups are exposed to both heat and cold.\nImago Sentinel-3 heat indicators at LSOA.\n\nGo further\n\nWork at LSOA level with the Imago 100 m LSOA product, joined directly to greenspace and the LSOA table.\nUse the NCEO 100 m pixels to look at day-to-day variation during hot spells in specific neighbourhoods.\n\nBy 15:30:\n\nHeat exposure gaps for two or three groups (for example most vs least deprived areas, older residents, social renters).\nA simple model showing how each gap changes once greenspace is accounted for.\nA one-slide policy summary for Insights North East. It should note that these are area-level patterns, not measures of what individuals experience.\n\n\n\n\n\n\n\n\n\nNote\n\n\n\nOutputs and recognition\nAll participant contributions incorporated into future published work will be acknowledged. Selected outputs will be showcased as data stories in the Book of Imagery or on the Imago blog, and may be developed further with Imago and our partners after the event. See Outputs for what each team should produce.",
     "crumbs": [
       "Hackathon Challenges"
     ]
@@ -359,7 +359,18 @@
     "href": "output.html",
     "title": "Outputs",
     "section": "",
-    "text": "Expected Outputs\nWith only one day, aim for one clear answer to one well-framed question rather than a complete analysis. Each team produces one of the following, depending on its challenge:\n1. A hotspot comparison (What makes a hotspot?)\nThe hottest and coolest areas, a side-by-side comparison of their surface cover and built-up density, and three or four examples illustrated with Sentinel-2 imagery.\n2. A greenness–temperature analysis (Does green cool?)\nA plot of the land surface temperature–NDVI relationship for day and night, and a map of places that are hotter than their greenness predicts, with a short note on why for two or three of them.\n3. A heat inequality brief (Who lives in the heat?)\nHeat exposure gaps for two or three social groups, a simple model showing how each gap changes once greenspace is accounted for, and a one-slide policy summary for Insights North East.\nOutputs can take whatever form best communicates the findings: a static map with a short brief, a notebook, a simple dashboard or an interactive map.",
+    "text": "Expected Outputs\nWith only one day, aim for one clear answer to one well-framed question rather than a complete analysis. By 15:30, every team should have:\nWhat this might look like for each theme:\n1. Urban heat: a hotspot comparison (what makes a hotspot?)\nThe hottest and coolest areas, a side-by-side comparison of their surface cover and built-up density, and three or four examples illustrated with Sentinel-2 imagery.\n2. Greenspace and cooling: a greenness–temperature analysis (does green cool?)\nA plot of the land surface temperature–NDVI relationship for day and night, and a map of places that are hotter than their greenness predicts, with a short note on why for two or three of them.\n3. Unequal exposure: a heat inequality brief (who lives in the heat?)\nHeat exposure gaps for two or three social groups, a simple model showing how each gap changes once greenspace is accounted for, and a one-slide policy summary for Insights North East.\nOutputs can take whatever form best communicates the findings: a static map with a short brief, a notebook, a simple dashboard or an interactive map.",
+    "crumbs": [
+      "Hackathon Challenges",
+      "Outputs"
+    ]
+  },
+  {
+    "objectID": "output.html#expected-outputs",
+    "href": "output.html#expected-outputs",
+    "title": "Outputs",
+    "section": "",
+    "text": "a key finding: one clear result, backed by a map, plot or comparison;\na key message: what a decision-maker should take away, and the limits of the data;\nsuggested next steps: what would make this usable in practice.",
     "crumbs": [
       "Hackathon Challenges",
       "Outputs"
@@ -370,7 +381,7 @@
     "href": "output.html#presentation",
     "title": "Outputs",
     "section": "Presentation",
-    "text": "Presentation\nEach team gives a 7-minute presentation (maximum 5 slides, or another visual output) at the end of the day, followed by 2 minutes of questions. The judges will give feedback on relevance, use of the data, honesty about limits and clarity. A good presentation covers:\n\nThe question — what decision does this support, and for whom?\nThe data — what you used and why\nThe finding — the one thing a decision-maker should take away\nThe caveats — what the data can’t tell you\nNext steps — what would make this usable in practice\n\nTeams are encouraged to share their code and outputs in a GitHub repository.",
+    "text": "Presentation\nEach team gives a 7-minute presentation (maximum 5 slides, or another visual output) from 15:30, followed by 2 minutes of questions. The judges will give feedback on relevance, use of the data, honesty about limits and clarity. A good presentation covers:\n\nThe question — what decision does this support, and for whom?\nThe data — what you used and why\nThe finding — the one thing a decision-maker should take away\nThe caveats — what the data can’t tell you\nNext steps — what would make this usable in practice\n\nTeams are encouraged to share their code and outputs in a GitHub repository.",
     "crumbs": [
       "Hackathon Challenges",
       "Outputs"

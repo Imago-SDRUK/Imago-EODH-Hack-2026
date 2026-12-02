@@ -2,11 +2,11 @@
 
 **Wednesday 9 December 2026 · 10:00–16:30 · Faraday Room, The Catalyst, Newcastle upon Tyne**
 
-A collaborative, fast-paced day working in small interdisciplinary teams on real-world local challenges, using Earth observation products from Imago and the EODH.
+A collaborative, fast-paced day working in small interdisciplinary teams on real local questions, using Earth observation products from Imago and the EODH.
 
 ::: callout-important
 **Before the day**\
-All participants should attend the two [preparation meetings](preparation.qmd): the **team meeting on Monday 30 November** and the **EODH workspace introduction on Wednesday 2 December**. Arriving with your team formed, your problem statement in hand and your EODH workspace working is what makes a six-hour hackathon possible.
+Work through the [Before the day](before.qmd) checklist. Arriving with your theme read, a question agreed and your EODH workspace working is what makes a one-day hackathon possible.
 :::
 
 ------------------------------------------------------------------------
@@ -47,7 +47,7 @@ Why Earth observation for local policy, what Imago and the EODH provide, and how
 
 ### 10:30–12:30 — Sprint 1 {.unnumbered}
 
-Teams agree a focused question within their problem statement, explore the data in their EODH workspace and start building. Mentors from Imago and the EODH circulate to help with data access and methods; policy participants help keep the work anchored to a real decision.
+Teams confirm a focused question within their theme, explore the data in their EODH workspace and start building. Mentors from Imago and the EODH circulate to help with data access and methods; policy participants help keep the work anchored to a real decision.
 
 ### 13:15–13:30 — Mid-point stand-up {.unnumbered}
 
@@ -59,13 +59,13 @@ Finish the analysis, make the output readable for a non-technical audience and p
 
 ### 15:30–16:30 — Presentations and close {.unnumbered}
 
-Each team presents for **7 minutes** with **2 minutes of questions**. Policy partners reflect on which outputs feel most useful and how they might be taken forward.
+Each team presents for **7 minutes** with **2 minutes of questions** (see [Outputs](output.qmd)). Policy partners reflect on which outputs feel most useful and how they might be taken forward.
 
 ------------------------------------------------------------------------
 
 ## Mentors and judges {.unnumbered}
 
-**Mentors.** Each team is supported through the day by mentors from **Imago** and the **EODH**, who help with data access, methods and code, and by policy mentors who help keep the work anchored to a real decision. Mentors also join the [team meeting on 30 November](preparation.qmd) and the [EODH session on 2 December](preparation.qmd).
+**Mentors.** Each team is supported through the day by mentors from **Imago** and the **EODH**, who help with data access, methods and code, and by policy mentors who help keep the work anchored to a real decision. Each team's Imago mentor is listed in the [welcome slides](slides/welcome.html).
 
 **Judges.** A small panel of policy and technical partners will watch the presentations and give feedback. They will look for:
 
@@ -76,18 +76,15 @@ Each team presents for **7 minutes** with **2 minutes of questions**. Policy par
 
 The judging panel:
 
--   **Federica Moscato** (EODH)
--   **Dani Arribas-Bel** (Principal Investigator, Imago)
--   A judge from **Insights North East** (name to be confirmed)
-
-*Mentor names will be announced before the event.*
-
-<!-- TODO: add mentor names and the Insights North East judge once confirmed -->
+-   **Dani Arribas-Bel** (Principal Investigator, Imago: Data Service for Imagery)
+-   **Paul Goodman** (Senior Data Scientist, [National Innovation Centre for Data](https://www.nicd.org.uk/meet-the-team))
+-   **Federica Moscato** (Earth Observation Data Hub)
+-   A judge from **Insights North East** (to be confirmed)
 
 ------------------------------------------------------------------------
 
 ## What to bring {.unnumbered}
 
 -   A laptop and charger (technical participants)
--   Your **EODH login** set up at the 2 December session
--   Any local knowledge, documents or policy questions relevant to your problem statement (policy participants)
+-   Your **EODH login**, already tested in your team's workspace
+-   Any local knowledge, documents or policy questions relevant to your theme (policy participants)

@@ -5,11 +5,9 @@ The hackathon starts from **Newcastle upon Tyne**. Working on one city lets team
 ## Why Newcastle? {.unnumbered}
 
 -   **A mix of urban forms.** Dense terraced and inner-city neighbourhoods, large post-war estates, suburbs, river corridor, and major green spaces such as the Town Moor and Jesmond Dene all sit within one local authority. That mix produces real variation in heat and greenspace.
--   **Strong local partnerships.** Insights North East and the North East Data Network connect researchers directly with local authority and public health teams, so problem statements come from real policy needs.
+-   **Strong local partnerships.** Insights North East and the North East Data Network connect researchers directly with local authority and public health teams, so the themes come from real policy needs.
 -   **Heat in a cool region.** The North East is among the cooler parts of England, which keeps cold exposure a live public health concern, yet hot spells still produce marked differences in heat between neighbourhoods, and a region less used to heat may be less prepared for it.
 -   **A regional comparison.** The wider North East adds Gateshead, Sunderland, the Tyneside boroughs, County Durham and Northumberland, from dense urban cores to market towns and rural areas.
-
-<!-- TODO: add 2–3 headline facts from local partners (e.g. relevant council strategies, heat–health or tree-planting plans) once confirmed -->
 
 ## Geographies {.unnumbered}
 
@@ -39,8 +37,8 @@ Number of 2021 MSOAs and LSOAs in each local authority of the North East Mayoral
 | Northumberland | 38 | 200 |
 | **North East MSA total** | **253** | **1,257** |
 
-Newcastle alone has only 34 MSOAs, which is few for estimating relationships. See *Choosing your scale* on the [Challenges](probstatement.qmd) page.
+Newcastle alone has only 34 MSOAs, which is few for estimating relationships. See *Choosing your scale* on the [Themes](probstatement.qmd) page.
 
 ::: {.callout-note title="Pixels and places"}
-Satellite data come as **pixels** (for example 10 m, 30 m or 1 km grids); policy works in **places**. A big part of every challenge is deciding how to move between the two: which pixels belong to an LSOA, how to treat water and roads, and whether a mean, a maximum or a share of pixels above a threshold best answers the question.
+Satellite data come as **pixels** (for example 10 m, 30 m or 1 km grids); policy works in **places**. A big part of every theme is deciding how to move between the two: which pixels belong to an LSOA, how to treat water and roads, and whether a mean, a maximum or a share of pixels above a threshold best answers the question.
 :::

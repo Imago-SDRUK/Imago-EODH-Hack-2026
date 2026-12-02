@@ -5,7 +5,7 @@ A curated list of tutorials, courses and software for working with Earth observa
 ::: {.callout-note collapse="true"}
 ## Video: a quick tour of this website (4.5 min)
 
-A walkthrough of the site: the schedule, preparation meetings, challenges, data and resources.
+A walkthrough of an earlier version of the site: the schedule, themes, data and resources. Some pages have since been reorganised.
 
 ```{=html}
 <video controls preload="none" playsinline poster="assets/video/hackathon-walkthrough-poster.jpg" style="width:100%; height:auto; border-radius:4px;">
@@ -17,9 +17,10 @@ A walkthrough of the site: the schedule, preparation meetings, challenges, data 
 
 ------------------------------------------------------------------------
 
-## Slides {.unnumbered}
+## Slides and recording {.unnumbered}
 
--   [**Welcome & Housekeeping**](slides/welcome.html){target="_blank"}: EODH workspace introduction, Wednesday 2 December. Covers where to find everything, the challenges and teams, what each team delivers and the timetable for 9 December.
+-   [**Welcome & Housekeeping slides**](slides/welcome.html){target="_blank"}: EODH workspace introduction, Wednesday 2 December. Covers where to find everything, the themes and teams, what each team delivers and the timetable for 9 December.
+-   [**Recording of the 2 December session**](preparation.qmd#eodh-workspace-introduction-wednesday-2-december): coming soon.
 
 ------------------------------------------------------------------------
 
@@ -31,7 +32,7 @@ A walkthrough of the site: the schedule, preparation meetings, challenges, data 
 **On GitHub, now:** the starter notebooks in [**`tutorial/`**](https://github.com/Imago-SDRUK/Imago-EODH-Hack-2026/tree/main/tutorial), so you can read them before the day. The heat and greenspace datasets are too large for GitHub and are only in the workspaces; the [`data/`](https://github.com/Imago-SDRUK/Imago-EODH-Hack-2026/tree/main/data) folder holds the smaller supporting tables.
 :::
 
-Every notebook follows the same steps: load, explore, analyse and visualise. Munazza walks through them at the [2 December session](preparation.qmd) ([slides](slides/welcome.html)).
+Every notebook follows the same steps: load, explore, analyse and visualise. Munazza walks through them in the [2 December session](preparation.qmd#eodh-workspace-introduction-wednesday-2-december).
 
 | Notebook | Dataset | Status |
 |----------------------------|------------------------------------|-------------|
@@ -63,6 +64,10 @@ You don't need a GitHub account to view them: open a notebook on GitHub to read 
 -   [**Imago Data Catalogue**](https://data.imago.ac.uk/) — search and browse Imago's data products (preview release).
 -   [**Imago: Data Service for Imagery**](https://imago.ac.uk/) — about the service.
 -   [**Imago training materials**](https://imago-sdruk.github.io/Imago_training) — tutorials on working with satellite-derived data for social science.
+
+## Insights North East {.unnumbered}
+
+-   [**Insights North East**](https://insightsnortheast.co.uk/) and the **North East Data Network (DataNEt)**: the region's data–policy community.
 
 ------------------------------------------------------------------------
 

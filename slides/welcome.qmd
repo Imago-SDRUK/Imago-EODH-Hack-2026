@@ -26,7 +26,7 @@ format:
 ::: title-meta
 **Hackathon day:** Wednesday 9 December, 10:00–16:30 · Faraday Room, The Catalyst, Newcastle Helix
 
-**Today:** Elisabetta Pietrostefani (Imago) · Dylan Pilling (EODH) · Munazza Usmani (Imago)
+**Today:** Elisabetta Pietrostefani (Imago) · Ag Stephens (EODH) · Dylan Pilling (EODH) · Munazza Usmani (Imago)
 :::
 
 ::: logo-strip
@@ -44,7 +44,7 @@ format:
 ```{=html}
 <table class="agenda">
 <tr class="now"><td>11:00–11:05</td><td><strong>Welcome &amp; housekeeping</strong></td><td>Imago · Elisabetta</td></tr>
-<tr class="next"><td>11:05–11:15</td><td><strong>Introduction to EODH</strong>: what the Hub is for, what it can do, and why use it to access and analyse Earth observation data</td><td>EODH · Dylan</td></tr>
+<tr class="next"><td>11:05–11:15</td><td><strong>Introduction to EODH</strong>: what the Hub is for, what it can do, and why use it to access and analyse Earth observation data</td><td>EODH · Ag</td></tr>
 <tr><td>11:15–11:30</td><td><strong>Platform overview and demo</strong>: navigating the platform; workspaces, compute and storage; finding datasets such as Landsat and Sentinel-2; managing files, saving and exporting; limitations and good practice</td><td>EODH · Dylan</td></tr>
 <tr><td>11:30–11:50</td><td><strong>Hackathon workspaces, data and starter notebooks</strong>: an overview of the hackathon datasets, opening your workspace and launching Jupyter, and walking through the Python notebooks to load, explore, analyse and visualise the data</td><td>Imago · Munazza</td></tr>
 <tr><td>11:50–12:00</td><td><strong>Questions</strong></td><td>All</td></tr>
@@ -151,7 +151,7 @@ Is exposure to day and night heat unequal across social groups, and how much is 
 :::
 
 ::: callout-bar
-**Make the most of it.** Start in **Newcastle**; scale up to the North East if you have time. Every dataset is open to every team, so mix them as you need. Full details: **Challenges** page on the website.
+**Make the most of it.** Start in **Newcastle**; scale up to the North East if you have time. Every dataset is open to every team, so mix them as you need. Full details: **Themes** page on the website.
 :::
 
 ## Four teams
@@ -307,7 +307,7 @@ The 100 m pixel data are large: keep pixel work to Newcastle or a pilot area. Id
 
 [Earth Observation Data Hub]{.kicker}
 
-[Over to Dylan]{.big}
+[Over to Ag]{.big}
 
 [What the Hub is for, what it can do, and a tour of the platform]{.lead .subtle}
 

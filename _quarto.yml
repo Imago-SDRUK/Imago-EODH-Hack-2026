@@ -17,18 +17,18 @@ book:
   reader-mode: true
   chapters:
     - index.qmd
-    - overview.qmd
-    - part: workshop.qmd
+    - part: before.qmd
       chapters:
         - preparation.qmd
         - eodh-start.qmd
+    - part: workshop.qmd
+      chapters:
+        - output.qmd
     - part: probstatement.qmd
       chapters:
         - casestudy.qmd
         - datasets.qmd
-        - output.qmd
-        - resources.qmd
-    - references.qmd
+    - resources.qmd
 
   page-footer:
     left: |

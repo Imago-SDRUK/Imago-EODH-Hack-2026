@@ -104,7 +104,7 @@
     "href": "workshop.html#schedule",
     "title": "The Hackathon Day",
     "section": "Schedule",
-    "text": "Schedule\nDraft schedule — timings may shift slightly on the day.\n\n\n\nTime\nSession\n\n\n\n\n09:30–10:00\nArrival, registration and coffee\n\n\n10:00–10:30\nWelcome, framing and a quick tour of the data\n\n\n10:30–12:30\nSprint 1 — scope, explore and build\n\n\n12:30–13:15\nLunch\n\n\n13:15–13:30\nMid-point stand-up (2 minutes per team)\n\n\n13:30–15:00\nSprint 2 — build, refine and prepare to present\n\n\n15:00–15:45\nTeam presentations (5 min + 2 min Q&A)\n\n\n15:45–16:00\nFeedback from policy partners and close",
+    "text": "Schedule\nDraft schedule — timings may shift slightly on the day.\n\n\n\nTime\nSession\n\n\n\n\n09:30–10:00\nArrival, registration and coffee\n\n\n10:00–10:30\nWelcome, framing and a quick tour of the data\n\n\n10:30–12:30\nSprint 1 — scope, explore and build\n\n\n12:30–13:15\nLunch\n\n\n13:15–13:30\nMid-point stand-up (2 minutes per team)\n\n\n13:30–15:00\nSprint 2 — build, refine and prepare to present\n\n\n15:00–15:45\nTeam presentations (7 min + 2 min Q&A)\n\n\n15:45–16:00\nFeedback from policy partners and close",
     "crumbs": [
       "The Hackathon Day"
     ]
@@ -114,7 +114,7 @@
     "href": "workshop.html#session-details",
     "title": "The Hackathon Day",
     "section": "Session details",
-    "text": "Session details\n\n10:00–10:30 — Welcome and framing\nWhy Earth observation for local policy, what Imago and the EODH provide, and how the day connects to the North East’s priorities on heat and greenspace.\n\n\n\n10:30–12:30 — Sprint 1\nTeams agree a focused question within their problem statement, explore the data in their EODH workspace and start building. Mentors from Imago and the EODH circulate to help with data access and methods; policy participants help keep the work anchored to a real decision.\n\n\n13:15–13:30 — Mid-point stand-up\nEach team gives a two-minute update: what question you’re answering, what’s working and what’s blocking you.\n\n\n13:30–15:00 — Sprint 2\nFinish the analysis, make the output readable for a non-technical audience and prepare a short presentation.\n\n\n15:00–16:00 — Presentations and close\nEach team presents for 5 minutes with 2 minutes of questions. Policy partners reflect on which outputs feel most useful and how they might be taken forward.",
+    "text": "Session details\n\n10:00–10:30 — Welcome and framing\nWhy Earth observation for local policy, what Imago and the EODH provide, and how the day connects to the North East’s priorities on heat and greenspace.\n\n\n\n10:30–12:30 — Sprint 1\nTeams agree a focused question within their problem statement, explore the data in their EODH workspace and start building. Mentors from Imago and the EODH circulate to help with data access and methods; policy participants help keep the work anchored to a real decision.\n\n\n13:15–13:30 — Mid-point stand-up\nEach team gives a two-minute update: what question you’re answering, what’s working and what’s blocking you.\n\n\n13:30–15:00 — Sprint 2\nFinish the analysis, make the output readable for a non-technical audience and prepare a short presentation.\n\n\n15:00–16:00 — Presentations and close\nEach team presents for 7 minutes with 2 minutes of questions. Policy partners reflect on which outputs feel most useful and how they might be taken forward.",
     "crumbs": [
       "The Hackathon Day"
     ]
@@ -370,7 +370,7 @@
     "href": "output.html#presentation",
     "title": "Outputs",
     "section": "Presentation",
-    "text": "Presentation\nEach team gives a 5-minute presentation (maximum 5 slides) at the end of the day, followed by 2 minutes of questions. The judges will give feedback on relevance, use of the data, honesty about limits and clarity. A good presentation covers:\n\nThe question — what decision does this support, and for whom?\nThe data — what you used and why\nThe finding — the one thing a decision-maker should take away\nThe caveats — what the data can’t tell you\nNext steps — what would make this usable in practice\n\nTeams are encouraged to share their code and outputs in a GitHub repository.",
+    "text": "Presentation\nEach team gives a 7-minute presentation (maximum 5 slides, or another visual output) at the end of the day, followed by 2 minutes of questions. The judges will give feedback on relevance, use of the data, honesty about limits and clarity. A good presentation covers:\n\nThe question — what decision does this support, and for whom?\nThe data — what you used and why\nThe finding — the one thing a decision-maker should take away\nThe caveats — what the data can’t tell you\nNext steps — what would make this usable in practice\n\nTeams are encouraged to share their code and outputs in a GitHub repository.",
     "crumbs": [
       "Hackathon Challenges",
       "Outputs"

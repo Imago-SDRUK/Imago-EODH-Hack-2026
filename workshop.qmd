@@ -32,7 +32,7 @@ NE4 5TG
 | 12:30–13:15 | Lunch |
 | 13:15–13:30 | Mid-point stand-up (2 minutes per team) |
 | 13:30–15:00 | **Sprint 2** — build, refine and prepare to present |
-| 15:00–15:45 | Team presentations (5 min + 2 min Q&A) |
+| 15:00–15:45 | Team presentations (7 min + 2 min Q&A) |
 | 15:45–16:00 | Feedback from policy partners and close |
 
 ------------------------------------------------------------------------
@@ -59,7 +59,7 @@ Finish the analysis, make the output readable for a non-technical audience and p
 
 ### 15:00–16:00 — Presentations and close {.unnumbered}
 
-Each team presents for **5 minutes** with **2 minutes of questions**. Policy partners reflect on which outputs feel most useful and how they might be taken forward.
+Each team presents for **7 minutes** with **2 minutes of questions**. Policy partners reflect on which outputs feel most useful and how they might be taken forward.
 
 ------------------------------------------------------------------------
 

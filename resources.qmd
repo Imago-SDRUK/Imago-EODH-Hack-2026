@@ -17,6 +17,12 @@ A walkthrough of the site: the schedule, preparation meetings, challenges, data 
 
 ------------------------------------------------------------------------
 
+## Slides {.unnumbered}
+
+-   [**Welcome & Housekeeping**](slides/welcome.html){target="_blank"}: EODH workspace introduction, Wednesday 2 December. Covers where to find everything, the challenges and teams, what each team delivers and the timetable for 9 December.
+
+------------------------------------------------------------------------
+
 ## Hackathon notebooks and data {.unnumbered}
 
 ::: callout-important

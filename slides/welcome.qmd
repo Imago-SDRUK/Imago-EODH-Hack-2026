@@ -30,12 +30,26 @@ format:
 :::
 
 ::: logo-strip
-![](../assets/Imago-logo.png){fig-alt="Imago: Data Service for Imagery"}
-![](../assets/logos/EO-Data-Hub-logo_colour_425px.png){fig-alt="Earth Observation Data Hub"}
-![](../assets/logos/InsightsNorthEast_Logo_FullColour_RGB-300x105.png){fig-alt="Insights North East"}
-![](../assets/logos/NCEO_logo.jpg){fig-alt="National Centre for Earth Observation"}
-![](../assets/logos/UoL_logo.png){fig-alt="University of Leicester"}
+![](../assets/Imago-logo.png){.logo-md fig-alt="Imago: Data Service for Imagery"}
+![](../assets/logos/EO-Data-Hub-logo_colour_425px.png){.logo-md fig-alt="Earth Observation Data Hub"}
+![](../assets/logos/InsightsNorthEast_Logo_FullColour_RGB-300x105.png){.logo-md fig-alt="Insights North East"}
+![](../assets/logos/NCEO_logo.jpg){.logo-sm fig-alt="National Centre for Earth Observation"}
+![](../assets/logos/UoL_logo.png){.logo-sm fig-alt="University of Leicester"}
 :::
+
+## Today's session {.align-top}
+
+[Wednesday 2 December · 11:00–12:00 · Microsoft Teams]{.kicker}
+
+```{=html}
+<table class="agenda">
+<tr class="now"><td>11:00</td><td><strong>Welcome &amp; housekeeping</strong></td><td>Imago · Elisabetta</td></tr>
+<tr class="next"><td>10 min</td><td><strong>Introduction to EODH</strong>: what the Hub is for, what it can do, and why use it to access and analyse Earth observation data</td><td>EODH · Dylan</td></tr>
+<tr><td>15 min</td><td><strong>Platform overview and demo</strong>: navigating the platform; workspaces, compute and storage; finding datasets such as Landsat and Sentinel-2; managing files, saving and exporting; limitations and good practice</td><td>EODH · Dylan</td></tr>
+<tr><td>20 min</td><td><strong>Hackathon workspaces, data and starter notebooks</strong>: an overview of the hackathon datasets, opening your workspace and launching Jupyter, and walking through the Python notebooks to load, explore, analyse and visualise the data</td><td>Imago · Munazza</td></tr>
+<tr><td></td><td><strong>Questions</strong></td><td>All</td></tr>
+</table>
+```
 
 ## Everything is on the hackathon website
 
@@ -148,16 +162,11 @@ Is exposure to day and night heat unequal across social groups, and how much is 
 
 [Confirmed]{.status .ok}
 
-[What makes a hotspot? · Urban heat]{.challenge}
+[What makes a hotspot?<br>Urban heat]{.challenge}
 
-[Imago mentor: Munazza]{.mentor}
+[Imago mentor]{.mlabel}
 
-- Lauren [· Northumbria University]{.aff}
-- Elena
-- Joshua [· Durham County Council]{.aff}
-- Eman [· Newcastle University]{.aff}
-- Herbert
-- Wassila
+[Munazza]{.mname}
 ::::
 
 :::: {.card .team .t-green}
@@ -165,15 +174,15 @@ Is exposure to day and night heat unequal across social groups, and how much is 
 
 [May merge]{.status .tbc}
 
-[Does green cool? · Greenspace and cooling]{.challenge}
+[Does green cool?<br>Greenspace and cooling]{.challenge}
 
-[Imago mentors: Maria, Reza, Rachel]{.mentor}
+[Imago mentors]{.mlabel}
 
-- Dylan
-- Joe [· JF Scientific]{.aff}
-- Saidur
-- Peter [· Newcastle City Council]{.aff}
-- Ambreen [· Durham County Council]{.aff}
+[Maria, Reza, Rachel]{.mname}
+
+[On the day]{.mlabel}
+
+[Ron, Rachel]{.mname}
 ::::
 
 :::: {.card .team .t-lav}
@@ -181,14 +190,11 @@ Is exposure to day and night heat unequal across social groups, and how much is 
 
 [May merge]{.status .tbc}
 
-[Who lives in the heat? · Unequal exposure]{.challenge}
+[Who lives in the heat?<br>Unequal exposure]{.challenge}
 
-[Imago mentor: Elisabetta]{.mentor}
+[Imago mentor]{.mlabel}
 
-- Reslan
-- Ameer
-- Elizabeth [· Newcastle University]{.aff}
-- Paul [· Gateshead Council]{.aff}
+[Elisabetta]{.mname}
 ::::
 
 :::: {.card .team .t-lav}
@@ -196,27 +202,17 @@ Is exposure to day and night heat unequal across social groups, and how much is 
 
 [Confirmed]{.status .ok}
 
-[Who lives in the heat? · Unequal exposure]{.challenge}
+[Who lives in the heat?<br>Unequal exposure]{.challenge}
 
-[Imago mentor: Vitaly]{.mentor}
+[Imago mentor]{.mlabel}
 
-- Julia [· UC3M Madrid]{.aff}
-- Gainbi [· Newcastle University]{.aff}
-- Andrew [· Bangor University]{.aff}
-- Xiaobin [· Newcastle University]{.aff}
-- Ruth [· Newcastle City Council]{.aff}
-- Jingyan
-- Stefanos
+[Vitaly]{.mname}
 ::::
-:::
-
-::: footnote
-Surface Tension and Degrees Apart are confirmed. Green Buffer and Unequal Degrees may merge, depending on final sign-ups. EODH mentors also support all teams.
 :::
 
 ## What each team delivers
 
-[By 15:00 on Wednesday 9 December]{.kicker}
+[By 15:30 on Wednesday 9 December]{.kicker}
 
 ::: {.cards .c3}
 :::: {.card .t-orange}
@@ -269,58 +265,43 @@ What would make this usable in practice: more data, better methods, a policy use
 <tr class="work"><td>10:30–12:30</td><td><strong>Sprint 1</strong>: scope, explore and build</td><td>2 h</td></tr>
 <tr><td>12:30–13:15</td><td>Lunch</td><td></td></tr>
 <tr><td>13:15–13:30</td><td>Mid-point stand-up (2 minutes per team)</td><td></td></tr>
-<tr class="work"><td>13:30–15:00</td><td><strong>Sprint 2</strong>: build, refine and prepare to present</td><td>1.5 h</td></tr>
-<tr class="now"><td>15:00–15:45</td><td><strong>Team presentations</strong> (7 min + 2 min questions)</td><td></td></tr>
-<tr><td>15:45–16:00</td><td>Feedback from policy partners and close</td><td></td></tr>
+<tr class="work"><td>13:30–15:30</td><td><strong>Sprint 2</strong>: build, refine and prepare to present</td><td>2 h</td></tr>
+<tr class="now"><td>15:30–16:10</td><td><strong>Team presentations</strong> (7 min + 2 min questions)</td><td></td></tr>
+<tr><td>16:10–16:30</td><td>Feedback from policy partners and close</td><td></td></tr>
 </table>
 ```
 
-::: callout-bar
-**About 3.5 hours of actual work.** Draft schedule: timings may shift slightly on the day.
+::: {.callout-bar .tight}
+**About 4 hours of actual work.** Draft schedule: timings may shift slightly on the day.
 :::
 
 ## Make the most of the day
 
 ::: {.cards .c2}
-:::: {.card .light}
+:::: {.card .plain}
 [One clear answer to one question]{.card-title}
 
 Aim for a single, well-framed question, not a complete analysis. Agree it with your team **before** the day.
 ::::
 
-:::: {.card .light}
+:::: {.card .plain}
 [Use the data provided]{.card-title}
 
 Everything is prepared and loaded in your workspace. Bringing in new datasets is **discouraged**: there isn't time to clean them.
 ::::
 
-:::: {.card .light}
+:::: {.card .plain}
 [Arrive ready to run]{.card-title}
 
 Log in to your workspace and run a starter notebook **before 9 December**. Login problems on the day cost your team its first sprint.
 ::::
 
-:::: {.card .light}
+:::: {.card .plain}
 [Watch the compute]{.card-title}
 
 The 100 m pixel data are large: keep pixel work to Newcastle or a pilot area. Idle notebook servers stop after **one hour**, so save often.
 ::::
 :::
-
-## Today's session {.align-top}
-
-[Wednesday 2 December · 11:00–12:00 · Microsoft Teams]{.kicker}
-
-```{=html}
-<table class="agenda">
-<tr class="now"><td>11:00</td><td><strong>Welcome &amp; housekeeping</strong></td><td>Imago · Elisabetta</td></tr>
-<tr class="next"><td>10 min</td><td><strong>Introduction to EODH</strong>: what the Hub is for, what it can do, and why use it to access and analyse Earth observation data</td><td>EODH · Dylan</td></tr>
-<tr><td>15 min</td><td><strong>Platform overview and demo</strong>: navigating the platform; workspaces, compute and storage; finding datasets such as Landsat and Sentinel-2; managing files, saving and exporting; limitations and good practice</td><td>EODH · Dylan</td></tr>
-<tr><td>20 min</td><td><strong>Hackathon workspaces, data and starter notebooks</strong>: an overview of the hackathon datasets, opening your workspace and launching Jupyter, and walking through the Python notebooks to load, explore, analyse and visualise the data</td><td>Imago · Munazza</td></tr>
-<tr><td>5 min</td><td><strong>Next steps</strong>: what to do before 9 December, documentation and where to get support</td><td>Imago · Elisabetta</td></tr>
-<tr><td></td><td><strong>Questions</strong></td><td>All</td></tr>
-</table>
-```
 
 ## Up next: Introduction to EODH {.dark background-gradient="linear-gradient(180deg, #4a4a49 0%, #767a89 55%, #8C91A8 100%)"}
 
@@ -330,39 +311,6 @@ The 100 m pixel data are large: keep pixel work to Newcastle or a pilot area. Id
 
 [What the Hub is for, what it can do, and a tour of the platform]{.lead .subtle}
 
-<!-- ===================== NEXT STEPS (end of session) ===================== -->
-
-## Next steps: before 9 December
-
-::: {.columns}
-:::: {.column width="58%"}
-::: steps
-- **Sign up to EODH** with a GitHub, Google or Microsoft login (see *Getting Started with EODH* on the website).
-- **Fill in the survey circulated by Brigid**, including the email linked to your EODH account, so we can add you to your team's workspace.
-- **Team workspaces, with the data loaded, will be ready on EODH by the end of Thursday 3 December.**
-- **Open your workspace and run a starter notebook** before the day. Tell us straight away if anything doesn't work.
-- **Agree one focused question** with your team and mentor, and read your challenge and the Data page.
-:::
-::::
-
-:::: {.column width="42%"}
-::: {.card .light}
-[Where to find things]{.card-title}
-
-- **Website:** schedule, challenges, data, outputs
-- **Starter notebooks:** `tutorial/` folder on GitHub, and preloaded in your workspace
-- **EODH:** docs, FAQs and cheat sheet (links on the *Resources* page)
-:::
-
-::: {.card .light style="margin-top:0.5em"}
-[Getting help]{.card-title}
-
-- **Data and notebooks:** your team's Imago mentor
-- **EODH accounts and workspaces:** EODH team, via your mentor
-- **Logistics:** Brigid Bell, brigid.bell [at] liverpool.ac.uk
-:::
-::::
-:::
 
 ## {.dark background-gradient="linear-gradient(180deg, #4a4a49 0%, #767a89 55%, #8C91A8 100%)"}
 

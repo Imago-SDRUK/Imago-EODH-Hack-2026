@@ -48,11 +48,11 @@ The Earth Observation Data Hub (EODH) and Imago teams will introduce the technic
 
 | Time | Session | Led by |
 |------|---------|--------|
-| 10 min | **Introduction to EODH:** what the Hub is for, what it can do, and why it is useful for accessing and analysing Earth observation data | EODH |
-| 15 min | **Platform overview and demo:** navigating the platform; workspaces, computing environments and storage; finding other datasets such as Landsat and Sentinel-2; managing files, saving work and exporting outputs; limitations and good practice | EODH |
-| 20 min | **Hackathon workspaces, datasets and notebooks:** an overview of the hackathon data and starter notebooks; opening your team workspace and launching Jupyter; finding the preloaded datasets and materials; walking through the Python notebooks; running example code to load, explore, analyse and visualise the data | Imago |
-| | **Questions** | All |
-| 5 min | **Next steps:** what to do before the hackathon, documentation, resources and where to get technical support | Imago |
+| 11:00–11:05 | **Welcome and housekeeping:** the hackathon, challenges, teams, what each team delivers and the timetable for 9 December ([slides](slides/welcome.html)) | Imago (Elisabetta) |
+| 11:05–11:15 | **Introduction to EODH:** what the Hub is for, what it can do, and why it is useful for accessing and analysing Earth observation data | EODH (Dylan) |
+| 11:15–11:30 | **Platform overview and demo:** navigating the platform; workspaces, computing environments and storage; finding other datasets such as Landsat and Sentinel-2; managing files, saving work and exporting outputs; limitations and good practice | EODH (Dylan) |
+| 11:30–11:50 | **Hackathon workspaces, datasets and notebooks:** an overview of the hackathon data and starter notebooks; opening your team workspace and launching Jupyter; finding the preloaded datasets and materials; walking through the Python notebooks; running example code to load, explore, analyse and visualise the data | Imago (Munazza) |
+| 11:50–12:00 | **Questions** | All |
 
 ::: callout-important
 **After 2 December**\

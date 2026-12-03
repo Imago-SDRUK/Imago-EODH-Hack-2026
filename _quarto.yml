@@ -7,7 +7,8 @@ project:
   resources:
     - assets/video/hackathon-walkthrough.mp4
     - assets/video/hackathon-walkthrough-poster.jpg
-    - slides/welcome.html
+    - assets/video/eodh-premeeting-2026-12-02-hq.mp4
+    - assets/video/eodh-premeeting-2026-12-02-hq_poster.png
 
 book:
   title: "From Pixels to Policy: An Earth Observation Hackathon"

@@ -19,8 +19,15 @@ A walkthrough of an earlier version of the site: the schedule, themes, data and 
 
 ## Slides and recording {.unnumbered}
 
--   [**Welcome & Housekeeping slides**](slides/welcome.html){target="_blank"}: EODH workspace introduction, Wednesday 2 December. Covers where to find everything, the themes and teams, what each team delivers and the timetable for 9 December.
--   [**Recording of the 2 December session**](preparation.qmd#eodh-workspace-introduction-wednesday-2-december): coming soon.
+- [**Welcome & Housekeeping slides**](slides/welcome.html){target="_blank"}: EODH workspace introduction, Wednesday 2 December. Covers where to find everything, the themes and teams, what each team delivers and the timetable for 9 December.
+- **Recording of the 2 December session** (1 hour): introduction to EODH, a platform demo, the hackathon workspaces and datasets, a walk-through of the starter notebooks, and next steps. See the [session details](preparation.qmd#eodh-workspace-introduction-wednesday-2-december).
+
+```{=html}
+<video controls preload="metadata" playsinline poster="assets/video/eodh-premeeting-2026-12-02-hq_poster.png" style="width:100%; height:auto; border-radius:4px;">
+  <source src="assets/video/eodh-premeeting-2026-12-02-hq.mp4" type="video/mp4">
+  <a href="assets/video/eodh-premeeting-2026-12-02-hq.mp4">Download the recording</a>
+</video>
+```
 
 ------------------------------------------------------------------------
 
@@ -35,11 +42,11 @@ A walkthrough of an earlier version of the site: the schedule, themes, data and 
 Every notebook follows the same steps: load, explore, analyse and visualise. Munazza walks through them in the [2 December session](preparation.qmd#eodh-workspace-introduction-wednesday-2-december).
 
 | Notebook | Dataset | Status |
-|----------------------------|------------------------------------|-------------|
+|------------------------|-------------------------------|-----------------|
 | [`01_air_temp.ipynb`](https://github.com/Imago-SDRUK/Imago-EODH-Hack-2026/blob/main/tutorial/01_air_temp.ipynb) | Imago air temperature indicators, HadUK-Grid (MSOA) | Available |
 | [`02_rgb.ipynb`](https://github.com/Imago-SDRUK/Imago-EODH-Hack-2026/blob/main/tutorial/02_rgb.ipynb) | Imago greenspace (LSOA) | Available |
-| [`03_lst_sentinel3.ipynb`](https://github.com/Imago-SDRUK/Imago-EODH-Hack-2026/blob/main/tutorial/03_lst_sentinel3.ipynb) | Imago Sentinel-3 LST heat indicators, ~1 km (MSOA) | Available |
-| [`04_lst_nceo.ipynb`](https://github.com/Imago-SDRUK/Imago-EODH-Hack-2026/blob/main/tutorial/04_lst_nceo.ipynb) | NCEO LST, ~100 m (LSOA) | Available |
+| [`03_lst_sentinel3.ipynb`](https://github.com/Imago-SDRUK/Imago-EODH-Hack-2026/blob/main/tutorial/03_lst_sentinel3.ipynb) | Imago Sentinel-3 LST heat indicators, \~1 km (MSOA) | Available |
+| [`04_lst_nceo.ipynb`](https://github.com/Imago-SDRUK/Imago-EODH-Hack-2026/blob/main/tutorial/04_lst_nceo.ipynb) | NCEO LST, \~100 m (LSOA) | Available |
 | [`05_eodh_data_access.ipynb`](https://github.com/Imago-SDRUK/Imago-EODH-Hack-2026/blob/main/tutorial/05_eodh_data_access.ipynb) | Sentinel-2 ARD and Landsat LST, accessed through EODH | Available |
 | [`06_population_imd_acquire.ipynb`](https://github.com/Imago-SDRUK/Imago-EODH-Hack-2026/blob/main/tutorial/06_population_imd_acquire.ipynb) | How the population and deprivation tables were built (you don't need to run it) | Available |
 | [`07_population_imd_explore.ipynb`](https://github.com/Imago-SDRUK/Imago-EODH-Hack-2026/blob/main/tutorial/07_population_imd_explore.ipynb) | Exploring the population and deprivation tables and matching them with greenspace | Available |
@@ -52,47 +59,46 @@ You don't need a GitHub account to view them: open a notebook on GitHub to read 
 
 ## Earth Observation Data Hub {.unnumbered}
 
--   [**Getting Started with EODH**](eodh-start.qmd) — our step-by-step guide for hackathon participants.
--   [**EODH documentation**](https://docs.eodatahub.org.uk/) — accounts, workspaces, the resource catalogue, notebooks and APIs.
--   [**EODH FAQs**](https://docs.eodatahub.org.uk/Help/faqs/) and [**cheat sheet**](https://docs.eodatahub.org.uk/Help/cheat-sheet/).
-
+- [**Getting Started with EODH**](eodh-start.qmd) — our step-by-step guide for hackathon participants.
+- [**EODH documentation**](https://docs.eodatahub.org.uk/) — accounts, workspaces, the resource catalogue, notebooks and APIs.
+- [**EODH FAQs**](https://docs.eodatahub.org.uk/Help/faqs/) and [**cheat sheet**](https://docs.eodatahub.org.uk/Help/cheat-sheet/).
 
 ------------------------------------------------------------------------
 
 ## Imago {.unnumbered}
 
--   [**Imago Data Catalogue**](https://data.imago.ac.uk/) — search and browse Imago's data products (preview release).
--   [**Imago: Data Service for Imagery**](https://imago.ac.uk/) — about the service.
--   [**Imago training materials**](https://imago-sdruk.github.io/Imago_training) — tutorials on working with satellite-derived data for social science.
+- [**Imago Data Catalogue**](https://data.imago.ac.uk/) — search and browse Imago's data products (preview release).
+- [**Imago: Data Service for Imagery**](https://imago.ac.uk/) — about the service.
+- [**Imago training materials**](https://imago-sdruk.github.io/Imago_training) — tutorials on working with satellite-derived data for social science.
 
 ## Insights North East {.unnumbered}
 
--   [**Insights North East**](https://insightsnortheast.co.uk/) and the **North East Data Network (DataNEt)**: the region's data–policy community.
+- [**Insights North East**](https://insightsnortheast.co.uk/) and the **North East Data Network (DataNEt)**: the region's data–policy community.
 
 ------------------------------------------------------------------------
 
 ## Geographic Data Science {.unnumbered}
 
--   [**A course in Geographic Data Science**](https://gdsl-ul.github.io/gds/) — the ENVS363/563 module from the Geographic Data Science Lab, University of Liverpool, with **Python** labs covering spatial data, mapping vector and raster data, spatial weights, ESDA and clustering.
--   [**Advanced Geovisualisation**](https://gdsl-ul.github.io/wma/) — **Python**-based geovisualisation; useful for teams building interactive maps.
+- [**A course in Geographic Data Science**](https://gdsl-ul.github.io/gds/) — the ENVS363/563 module from the Geographic Data Science Lab, University of Liverpool, with **Python** labs covering spatial data, mapping vector and raster data, spatial weights, ESDA and clustering.
+- [**Advanced Geovisualisation**](https://gdsl-ul.github.io/wma/) — **Python**-based geovisualisation; useful for teams building interactive maps.
 
 ------------------------------------------------------------------------
 
 ## Python {.unnumbered}
 
--   [**Mapping and Data Visualization with Python**](https://courses.spatialthoughts.com/python-dataviz.html) — Spatial Thoughts course covering GeoPandas, XArray, interactive maps with Folium and Leafmap, and dashboards with Streamlit. Notebooks run in Google Colab.
--   [**`rioxarray`**](https://corteva.github.io/rioxarray/) and [**`rasterstats`**](https://pythonhosted.org/rasterstats/) — reading rasters and computing zonal statistics (e.g. mean temperature per LSOA).
--   [**`pystac-client`**](https://pystac-client.readthedocs.io/) — searching STAC catalogues for satellite scenes.
+- [**Mapping and Data Visualization with Python**](https://courses.spatialthoughts.com/python-dataviz.html) — Spatial Thoughts course covering GeoPandas, XArray, interactive maps with Folium and Leafmap, and dashboards with Streamlit. Notebooks run in Google Colab.
+- [**`rioxarray`**](https://corteva.github.io/rioxarray/) and [**`rasterstats`**](https://pythonhosted.org/rasterstats/) — reading rasters and computing zonal statistics (e.g. mean temperature per LSOA).
+- [**`pystac-client`**](https://pystac-client.readthedocs.io/) — searching STAC catalogues for satellite scenes.
 
 ### Hackathon Python environment {.unnumbered}
 
 The workspaces will include the core packages below. Getting comfortable with a few of them before the day will help.
 
--   **Data processing:** `numpy`, `pandas`, `xarray`, `scipy`
--   **Geospatial analysis:** `rasterio`, `rioxarray`, `geopandas`, `shapely`, `pyproj`, `rasterstats`
--   **Earth observation and data access:** `pystac-client`, `pyeodh`, `odc-stac`, `requests`, `fsspec`, `s3fs`
--   **Visualisation and machine learning:** `matplotlib`, `scikit-learn`, `folium`
--   **Scientific data formats:** `netCDF4`, `h5netcdf`
+- **Data processing:** `numpy`, `pandas`, `xarray`, `scipy`
+- **Geospatial analysis:** `rasterio`, `rioxarray`, `geopandas`, `shapely`, `pyproj`, `rasterstats`
+- **Earth observation and data access:** `pystac-client`, `pyeodh`, `odc-stac`, `requests`, `fsspec`, `s3fs`
+- **Visualisation and machine learning:** `matplotlib`, `scikit-learn`, `folium`
+- **Scientific data formats:** `netCDF4`, `h5netcdf`
 
 ------------------------------------------------------------------------
 
